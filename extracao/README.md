@@ -11,6 +11,7 @@ pasta `docs/totvs`, dicionário gerado do dump de 27/10/2026).
 | `02_titulos_receber_abertos.sql` | títulos com saldo, por categoria | TGFFIN | aguarda template da Sankhya |
 | `03_base_contratos_haas.sql` | contratos HaaS reconstruídos das parcelas TRM futuras | TCSCON / TCSPSC / TCSPRE | conferir com as planilhas |
 | `04_produtos.sql` | produtos ativos no padrão da TGFPRO de produção | TGFPRO (delta) | revisado com a extração de produção; falta a fonte do SKU |
+| `sankhya_producao.sql` | dicionário dos campos AD_ + extrações de produção do Sankhya | todas | rodar no DbExplorer |
 | `defaults_tgfpro.csv` | 97 campos com valor único em produção | TGFPRO | copiar na carga |
 
 Ainda sem script (tabelas não documentadas pela Red Rex, mas presentes no dump):
@@ -29,3 +30,10 @@ SE2 (pagar), SA6/SE8 (bancos), SB2/SB9 (estoque e custo), CT1/CQ1/CTT (contábil
 As parcelas futuras de HaaS já existem como títulos (`TRM`) até 2029. Elas são a base dos
 contratos (script 03) e por isso **não** entram na carga de títulos (script 02 marca como
 `HAAS_PARCELA_FUTURA`). Carregar as duas coisas geraria cobrança em dobro no Sankhya.
+
+## Regra: todas as colunas
+
+Toda carga sai com **todas** as colunas do template "Todas as colunas", na ordem do template,
+incluindo os campos AD_ criados para a Apli. O inventário campo a campo está em
+`mapeamento/Inventario_Campos_Templates.xlsx` (gerado por `mapeamento/gerar_inventario.py`).
+Uma coluna só pode ir vazia se estiver vazia em produção ou se o inventário disser por quê.
