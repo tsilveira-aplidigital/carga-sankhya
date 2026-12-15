@@ -31,5 +31,8 @@ o mapeamento de origem e os scripts de extração/transformação.
 ## Pendências
 
 - [ ] Template de títulos a receber/pagar (TGFFIN) — pedir à Sankhya
-- [ ] Acesso de leitura ao repositório da Red Rex com o mapeamento do TOTVS
-- [ ] Definir fonte dos contratos HaaS/SaaS (TOTVS ou planilhas de controle)
+- [x] Mapeamento da Red Rex lido (`ApliDigital/prm` › `docs/totvs`, homolog) — ver `mapeamento/` e `extracao/`
+- [ ] Quem executa as consultas: Red Rex (tem o dump de 27/10) ou TI Apli com novo backup
+- [ ] Posição de 31/12: novo backup do TOTVS Cloud ou relatórios exportados pelo Financeiro
+- [ ] Decidir: parcelas HaaS (TRM) futuras viram contrato, não título (evitar cobrança em dobro)
+- [ ] Documentar SE2, SA6, SE8, SB2, SB9, CT1, CQ1, CTT (gerador da Red Rex) e escrever os scripts
