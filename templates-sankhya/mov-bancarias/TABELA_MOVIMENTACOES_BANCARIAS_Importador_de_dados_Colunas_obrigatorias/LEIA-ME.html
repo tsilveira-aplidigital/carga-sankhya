@@ -1,0 +1,611 @@
+<!DOCTYPE html> 
+<html>
+<head>
+    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+<style>
+
+    .div001 {
+        margin-left: 250px;
+     margin-bottom: 30px;
+     text-align: justify;
+        width: 70%;
+}
+
+    .div003 {
+        margin-left: 100px;
+        margin-bottom: 30px;
+  text-align: justify;
+     width: 80%;
+        margin-top: 30px;
+}
+
+    .div002 {
+        margin-left: auto;
+        margin-right: auto;
+  text-align: justify;
+     width: 80%;
+}
+
+    .img-logo {
+        height: 300px;
+  width: 80%;
+     margin-left: 150px;
+        margin-top: 5%;
+}
+
+    .img-logo-sankhya {
+        height: 50;
+        width: 200px;
+        margin-left: 150px;
+        margin-top: 10%;
+        float: right;
+        margin-bottom: 10%;
+}
+
+    .s001 {
+     text-align: center;
+        margin-bottom: 50px;
+        color: #66cc66;
+        font-family: 'Roboto';
+}
+
+    .s002 {
+     text-align: left;
+        margin-bottom: 20px;
+        margin-left: auto;
+        margin-right: auto;
+     text-align: justify;
+        line-height: 1.5;
+     width: 80%;
+        font-family: 'Roboto';        font-size: 18px;        color: #2e3c50;}
+
+    .center-table {
+         margin-left: auto;
+         margin-right: auto;
+         margin-bottom: 50px;
+}
+
+    h2,h1,h3,h4 {
+        font-family: 'Roboto';
+        color: #66cc66;
+}
+
+    p {
+     font-family: arial, sans-serif;
+     font-size: 18px;
+        text-align: justify;
+        text-indent: 50px;
+        line-height: 1.5;
+        color: #2e3c50;
+        font-family: 'Roboto';}
+
+    li {
+     font-family: arial, sans-serif;
+        font-size: 18px;
+        text-align: justify;
+}
+
+    .p001 {
+        font-family: arial, sans-serif;
+        font-size: 18px;
+        font-style: italic;  
+        text-align: justify;
+        text-indent: 0px;
+}
+
+    .p002 {
+        margin-bottom: 50px;
+        text-align: justify;
+}
+
+    table {
+        font-family: arial, sans-serif;
+        border-collapse: collapse;
+     width: 80%;
+}
+
+    td, th {
+        border: 1px solid #0c0c0c;
+        text-align: left;
+        padding: 8px;
+}
+
+    .th-center {
+        border: 1px solid #0c0c0c;
+        text-align: center;
+        padding: 8px;
+}
+
+    tr:nth-child(even) {
+        background-color:#f2f0ef;
+}
+
+    .tr-white{
+        background-color: rgb(134, 45, 45);
+}
+
+    div.scrollmenu {
+        background-color:#f2f0ef;
+        overflow: auto;
+        white-space: nowrap;
+}
+
+.center-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 95%;
+}
+    div.scrollmenu p {
+        display: inline-block;
+        color: #2b2727;
+        text-align: left;
+        padding: 14px;
+        text-decoration: none;
+}
+
+    div.scrollmenu a:hover {
+        background-color: #777;
+}
+
+    .verde {
+        color:#66cc66;
+    font-weight: bold;
+}
+
+    .negrito {
+        font-weight: bold;
+}
+
+    .italico {
+        font-style: italic; 
+}
+    .negrito-sublinhado {
+        font-weight: bold;
+        text-decoration: underline;
+}
+    .margem30 {
+        margin-bottom: 30px;
+}
+    .margem-left-150 {
+        margin-left: 150px;
+}
+    .margem-left-100 {
+        margin-left: 100px;
+}
+
+    .justo {
+        text-align: justify;
+}
+    .centralizado {
+        text-align: center;
+}
+</style>
+</head>
+<body>
+
+    <img class="img-logo" src="http://www.sankhya.com.br/files-extras/lps/ind-manual/Topobanner.png">
+
+    <div class="s001">
+        <h2>Importador de Dados</h2>
+</div><div class="s002"> 
+
+        <h2>Introdução</h2>
+
+        <p>Este documento tem por finalidade orientar quanto às regras e forma de preenchimento 
+        das colunas dos <span class="italico">templates</span> 
+        disponíveis para serem baixados e importados no Importador de Dados.
+</p>
+        
+</div><div class="s002">
+
+        <h2>Padrão Importador</h2>
+
+        <p>Os <span class="italico">templates</span> disponíveis estão categorizados por dois padrões 
+           de importação: Os que seguem do importador e os que não seguem. 
+           Esta indicação está disponível na coluna "Padrão" da aba "Baixar <span class="italico">Templates</span>" do 
+           Importador de Dados.</p>
+
+        <p>Desta forma, os <span class="italico">templates</span> que possuírem a informação "Sim", nesta coluna, seguem 
+           o padrão do importador; já os <span class="italico">templates</span> que possuírem a informação "Não", não 
+           utilizam do padrão. Esta indicação deve ser observada, e seguida, para o correto 
+           preenchimento dos <span class="italico">templates</span>, e para o bom comportamento da importação de 
+           dados em si.</p>
+
+        <p>A seguir estão as diferenças entre os dois tipos de padrão.</p>
+
+        <h3><span class="italico">Templates</span> que seguem o padrão do importador</h3>
+
+        <p>Os <span class="italico">templates</span> que seguem o padrão possuem tratativas específicas que 
+           possibilitam, ao usuário, escolher entre importar <span class="italico">templates</span> contendo apenas as colunas 
+           essenciais, ou todas as colunas de um determinado cadastro ou movimentação.</p>
+
+        <p>Além desta, existem tratativas específicas para otimizar o preenchimento dos 
+           <span class="italico">templates</span> e a importação em si, no que tange o relacionamento de dados através das 
+           colunas iniciadas com o prefixo  "ID_EXTERNO_+[nome da coluna]".</p>
+
+        <h3><span class="italico">Templates</span> que NÃO seguem o padrão do importador</h3>
+
+        <p>Os <span class="italico">templates</span> que NÃO seguem o padrão, não possuem as tratativas 
+           específicas mencionadas para os <span class="italico">templates</span> que seguem o padrão.</p>
+
+        <p>Estes <span class="italico">templates</span> possuem apenas o ".csv" contendo todas as colunas presentes na 
+           respectiva tabela. Além disso, as tratativas para relacionamento de dados, que são as 
+           colunas iniciadas com o prefixo "ID_EXTERNO_+[nome da coluna]", não estão disponíveis 
+           para <span class="italico">templates</span> que não possuem o padrão do importador.</p>
+
+        <p>Acesse o manual do Importador de Dados <a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/5874837664023-Importador-de-dados">clicando aqui</a> para consultar mais detalhes.</p>
+
+
+        <h2 class="margem30">Relacionamento entre tabelas</h2>
+        <p>Caso o arquivo ".csv" possua colunas que fazem referência a dados de outras tabelas, a seguir estão apresentadas 
+           as formas disponíveis para uma correta importação dos arquivos.</p>
+
+        <h3>Coluna "AD_IDEXTERNO"</h3>
+
+        <p>Quando os registros do <span class="italico">template</span> a ser importado 
+        servirem de referência para relacionamento de dados 
+        com registros de outros <span class="italico">templates</span>, será necessário criar a coluna "AD_IDEXTERNO" 
+        no dicionário de dados do Sankhya Om, bem como o seu índice no banco de dados.</p>
+
+        <p>Além disso, será necessário adicionar a coluna "AD_IDEXTERNO" aos arquivos ".csv" quando os registros 
+        dos <span class="italico">templates</span> a serem importados servirem de referência para relacionamento de dados 
+        com registros de outros <span class="italico">templates</span>. A coluna deve ser criada de acordo com a imagem a seguir:</p>
+
+     <img class="center-img" style="border:2px solid black" 
+        src="https://ajuda.sankhya.com.br/hc/article_attachments/1500011197562/mceclip2.png">
+
+        <p>A coluna "AD_IDEXTERNO" também será utilizada como chave para verificar se um 
+        registro que será importado para uma determinada tabela já existe na base. Os registros já 
+        existentes serão atualizados de acordo com os dados informados no <span class="italico">template</span> ".csv", caso 
+        a opção "Atualizar os registros" tenha sido selecionada para a pergunta "Deseja atualizar 
+        os registros existentes?" na aba "Importar Dados" do Importador de Dados.</p>
+
+        <p>Caso a opção "Não atualizar" tenha sido selecionada, os registros que possuírem o 
+        valor da coluna "AD_IDEXTERNO", coincidente com algum valor na coluna de mesmo 
+        nome no ".csv", serão ignorados na importação e os dados já existentes na base serão 
+        mantidos.</p>
+
+        <p>Esta coluna deve ser utilizada para preenchimento dos <span class="italico">ID's</span> de cada um dos registros que serão importados 
+        de acordo com o sistema legado. Estes <span class="italico">ID's</span> serão a referência para a realização dos vínculos existentes 
+        entre os cadastros e movimentações a serem importados, por isso devem ser corretamente preenchidos 
+        quando forem utilizados, caso contrário os vínculos não serão realizados e irão acarretar em 
+        problemas durante a importação ou inconsistências nos dados importados.</p>
+
+        <p><a href="https://www.youtube.com/watch?v=ZEJWGODXRAw">Clique aqui</a> para visualizar um vídeo com o procedimento de criação da coluna "AD_IDEXTERNO".</p>
+
+        <p>Conforme mencionado neste documento, é recomendável criar também um índice 
+        para as colunas "AD_IDEXTERNO". Este índice, ao ser criado, irá contribuir, 
+        consideravelmente para uma melhor performance da importação, reduzindo o tempo 
+        necessário para consulta de dados relacionados aos registros que serão processados.</p>
+
+        <p>Abaixo, você poderá visualizar uma imagem com um exemplo de criação de índice 
+        para a coluna "AD_IDEXTERNO" na tabela "TGFPAR": </p>
+
+     <img class="center-img" style="border:2px solid black" 
+        src="https://ajuda.sankhya.com.br/hc/article_attachments/4410942854039/imagem.png">
+
+        <p>Para mais informações sobre a criação de índice para a coluna "AD_IDEXTERNO", 
+        você pode consultar também um post na Comunidade Sankhya, <a href="https://comunidade.sankhya.com.br/t/dica-ja-criou-seu-indice-para-melhorar-a-performance-do-legacy-generico/1210">clicando aqui</a>.</p>
+
+        <p>Para maiores informações sobre a criação de colunas no dicionário de 
+        dados <a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597294-Dicion%C3%A1rio-de-Dados">clique aqui</a> 
+        para acessar a <span class="negrito-sublinhado">Central de Ajuda</span> do Sankhya Om.</p>
+
+    </div><div class="s002">
+
+        <h3>Colunas iniciadas com "ID_EXTERNO"</h3>
+
+        <p>Os <span class="italico">templates</span> que possuírem colunas iniciadas com o prefixo  "ID_EXTERNO_+[nome da coluna]" 
+        fazem referência a coluna "AD_IDEXTERNO" de outros <span class="italico">templates</span> de tabela, por isso devem ser 
+        preenchidos com o valor do "AD_IDEXTERNO" correspondente ao registro no qual deve ser realizado o vínculo.</p>
+
+        <p>Um exemplo para esta situação é o <span class="italico">template</span> de empresas, que se relaciona 
+        com os <span class="italico">templates</span> de bairro,
+        cidade e endereço. Desta forma as colunas "ID_EXTERNO_CODBAI", "ID_EXTERNO_CODCID" e "ID_EXTERNO_CODEND" 
+        do <span class="italico">template</span> de empresas deve ser preenchido com os respectivos valores dos 
+        registros na coluna "AD_IDEXTERNO" 
+        dos <span class="italico">templates</span> correspondentes.</p>
+
+        <p>Caso seja necessário, é possível referenciar registros em um <span class="italico">template</span> utilizando, 
+        como dado para o vínculo,
+        o código do Sankhya Om. Para isso é necessário que a coluna iniciada com "ID_EXTERNO_", que não será 
+        utilizada, seja removida do arquivo ".csv"; em seu lugar deverá ser inserida a coluna (com o mesmo nome 
+        no banco de dados) correspondente ao dado a ser vinculado, bastando preenchê-la com o código do Sankhya Om 
+        do registro em questão.</p>
+
+        <p>Utilizando novamente o <span class="italico">template</span> de empresas para exemplificar essa situação, 
+        caso seja necessário 
+        utilizar o código de bairro, cidade e endereço do Sankhya Om ao invés dos <span class="italico">ID's</span> externos 
+        nos <span class="italico">templates</span> 
+        correspondentes, basta remover as colunas "ID_EXTERNO_CODBAI", "ID_EXTERNO_CODCID" e "ID_EXTERNO_CODEND" 
+        do arquivo ".csv", adicionar as colunas "CODBAI", "CODCID" e "CODEND", e preencher as mesmas com os 
+        respectivos códigos de registros que serão utilizados para realizar os vínculos.</p>
+
+    </div>
+<div class="s002">
+
+        <h2>Tipos de <span class="italico">Templates</span></h2>
+        <p>Todos os arquivos baixados serão salvos com a extensão ".zip" por contemplarem, 
+        pelo menos, um arquivo ".csv" separados por ";" e um "leia-me.html". Vale destacar que dependendo 
+        do tipo de <span class="italico">template</span> selecionado haverá mais de um arquivo ".csv", como veremos a seguir:</p>
+
+
+        <h3><span class="italico">Templates</span> de tabelas</h3>
+        <p><span class="italico">Templates</span> de tabelas são os arquivos ".zip" compostos por um arquivo ".csv" que 
+        contém as colunas a serem preenchidas e um arquivo ".html" com as 
+        instruções para o preenchimento.</p>
+
+        <h3><span class="italico">Templates</span> de entidades</h3>
+        <p><span class="italico">Templates</span> de entidades são arquivos ".zip" compostos  pelos arquivos ".csv" 
+        de um grupo de tabelas que compõem a entidade selecionada e o arquivo ".html" 
+        com as instruções para o preenchimento de cada um dos arquivos.</p>
+
+
+        <h3>Colunas dos <span class="italico">templates</span></h3>
+        <p>No momento de baixar os <span class="italico">templates</span>, o Importador de Dados oferece 
+        duas opções de <span class="italico">download</span> tanto para 
+        <span class="italico">templates</span> de tabela, quanto 
+        para os <span class="italico">templates</span> de entidades. São elas:</p>
+         
+        <h4><span class="italico">Template</span> apenas com as colunas essenciais</h4>
+        <p>O arquivo ".zip" baixado irá conter um arquivo leia-me ".html" e o(s) 
+        <span class="italico">template(s)</span> ".csv" com as colunas essenciais da tabela ou entidade selecionada.</p>
+         
+        <h4><span class="italico">Template</span> com todas as colunas</h4>
+        <p>O arquivo ".zip" irá conter um arquivo leia-me ".html" e o(s) 
+        <span class="italico">template(s)</span> ".csv" com todas as colunas da tabela ou entidade selecionada.</p>
+
+        <h2>Busca CEP</h2>
+        <p>A fim de se gerar ganho no processo de preenchimento e importação de dados, 
+        os <span class="italico">templates</span> marcados como "Padrão" poderão utilizar o serviço de Busca CEP para o preenchimento automático de dados de Endereço, Cidade e Bairro.</p>
+
+        <p>Através desta funcionalidade, as colunas referentes a endereço, bairro e cidade deixam de ser essenciais.</p>
+
+        <p>Assim, antes de realizar a importação, selecione primeiramente, qual regra abaixo será considerada para realizar a importação de endereço: <span class="negrito">Como deseja realizar a importação de Endereço?</span></p>
+
+        <span class="negrito">Utilizar Correios priorizando a planilha:</span>
+        O Importador de Dados utilizará dos dados preenchidos na planilha de importação. Caso não encontre, e o CEP esteja preenchido, irá aplicar o serviço Busca CEP do Correios.
+
+ <br>        <span class="negrito">Utilizar os Correios priorizando os Correios:</span>
+        O Importador de Dados aplicará o serviço Busca CEP dos Correios. Sempre que o serviço de Busca CEP dos Correios retornar informação, a mesma será utilizada.
+
+ <br>        <span class="negrito">Utilizar somente planilha:</span>
+         O Importador de Dados não utilizará do serviço Busca CEP dos Correios, realizando a importação conforme dados da planilha.
+
+        <h2>Arquivo Leia-me</h2>
+        <p> O arquivo leia-me fornece uma descrição completa de cada uma das colunas a serem preenchidas 
+        no arquivo ".csv" da tabela. No caso dos <span class="italico">templates</span> de entidade 
+        as informações abrangem cada 
+        um dos arquivos que a compõem. Essa descrição inclui:</p> 
+
+        <span class="negrito">Coluna:</span>
+        Representa o nome da coluna na tabela.
+
+ <br>        <span class="negrito">Tipo:</span>
+        Representa o tipo de dado que deve ser preenchido na coluna.
+
+ <br>        <span class="negrito">Tamanho:</span>
+        Representa o limite máximo de caracteres que é permitido na coluna.
+
+ <br>        <span class="negrito">Descrição:</span>
+        Apresenta uma breve descrição da coluna.
+
+ <br>        <span class="negrito">Essencial:</span>
+        Se marcada com um "X", o preenchimento da coluna no ".csv" é essencial.
+
+ <br>        <span class="negrito">Valor <span class="italico">default</span>:</span>
+        Informa se existe um valor <span class="italico">default</span> para a coluna caso não seja informado nenhum dado.
+        Para as colunas que não possuem um valor padrão a linha da coluna estará vazia. 
+
+ <br> 	   <span class="negrito">Valores permitidos / Descrição:</span>
+        Quando existe uma lista de valores permitidos, o campo só poderá receber um dos valores listados.		   Esta coluna apresenta os valores seguidos de suas respectivas descrições (separados por "->"). 		   Exemplo: N -> Não. Apenas o valor deve ser preenchido no <span class="italico">template</span> ".csv".
+
+ <br>        <h2>Informações do(s) <span class="italico">template(s)</span></h2>
+        <p>A seguir estão as informações das colunas que compõem 
+        a(s) tabela(s) do <span class="italico">template</span> baixado.</p>
+</div>
+    
+    <div class="s002">
+        <h2><span class="italico">Template</span> de movimentações bancárias</h2>
+		   <p>A tabela a seguir apresenta as descrições das colunas 			  existentes no <span class="italico">template</span> da tabela de movimentações bancárias:</p>    </div><table class="center-table">
+  <tr>
+        <th class="th-center" colspan="7">Tabela: TGFMBC (Movimentações bancárias) </td>
+</tr>
+  <tr class="tr-white">
+    <th>Coluna</th>
+    <th class="centralizado">Tipo</th>
+    <th>Tamanho</th>
+    <th>Descrição</th>
+    <th>Essencial</th>
+    <th>Valor <span class="italico">default</span></th>
+    <th>Valores permitidos / Descrição</th>
+</tr>
+  <tr>
+<td>AD_IDEXTERNO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">256</td>
+<td>Id do Sistema de Origem</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCTABCOINT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Conta Origem</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODLANC</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Lanç. Origem</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODTIPOPER</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Cód.Tipo Operação</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DTLANC</td> 
+<td class="centralizado">DATE</td>
+<td class="centralizado"></td>
+<td>Dt. Lançamento<br>(Exemplo: 31/12/2021)</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NUBCO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Núm. Único Bancário</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ORIGMOV</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tipo de Movimento</td>
+<td class="centralizado">x</td>
+<td></td>
+<td>A -> Aplicação<br>D -> Depósito<br>F -> Financeiro<br>R -> Resgate<br>S -> Saque<br>T -> Transferência</td>
+  </tr>
+  <tr>
+<td>RECDESP</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Receita/Despesa</td>
+<td class="centralizado">x</td>
+<td>0 </td>
+<td>-1 -> Despesa<br>1 -> Receita</td>
+  </tr>
+  <tr>
+<td>VLRLANC</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Vlr. Lançamento</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODLANCDEST</td> 
+<td class="centralizado"></td>
+<td class="centralizado"></td>
+<td>Código do Tipo de Lançamento da Conta Destino</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCTABCOINTDEST</td> 
+<td class="centralizado"></td>
+<td class="centralizado"></td>
+<td>Id da Conta Bancária de Destino</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+</table>
+  <div class="div002">
+    <h2>Exemplos de <span class="italico">templates</span> preenchidos</h2>
+    <p>A seguir estão apresentados três exemplos de <span class="italico">templates</span>     preenchidos, sendo eles de empresas, parceiros e produtos.</p>
+
+<p></p>
+<p></p>
+    <p class="p002"></p>
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de cidades</h3>
+<div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;NOMECID;UF;CODMUNFIS
+<br> 
+            12345;UBERLANDIA;47;147</p>
+
+</div>
+
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de bairros</h3>
+<div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;NOMEBAI
+<br>
+            2222;LIBERDADE</p>
+
+</div>
+
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de endereços</h3>
+<div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;NOMEEND;TIPO
+<br>
+            1234;alexandre martins;Rua</p>
+
+    </div>
+
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de empresas</h3>
+    <div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;CGC;ID_EXTERNO_CODBAI;ID_EXTERNO_CODCID;NOMEFANTASIA;RAZAOABREV;RAZAOSOCIAL;EMAIL;
+            TELEFONE;INSCESTAD;ID_EXTERNO_CODEND;NUMEND;CEP;SIMPLES;CODREGTRIB
+<br>
+            36;24753500000162;22;2;
+            Sankhya;Sankhya LTDA;Sankhya Gestão de Negócios LTDA;sankhya@sankhya.com.br;34999999999;44455566677;
+            31;121;38405000;N;3</p>
+
+    </div>
+
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de parceiros</h3>
+    <div class="scrollmenu">
+
+
+        <p class="p001">AD_IDEXTERNO;ID_EXTERNO_CODBAI;ID_EXTERNO_CODCID;ID_EXTERNO_CODEND;NOMEPARC;TIPPESSOA;
+            CEP;NUMEND;RAZAOSOCIAL;CGC_CPF;EMAIL;TELEFONE;IDENTINSCESTAD;ATIVO;FORNECEDOR;CLIENTE;OBSERVACOES;
+            CPL_ID_EXTERNO_CODBAIENTREGA;CPL_ID_EXTERNO_CODCIDENTREGA;CPL_ID_EXTERNO_CODENDENTREGA;CPL_CEPENTREGA;
+            CPL_NUMENTREGA
+            <br>
+            221292;24687;15555;23441;Matrix Presentes;J;38400000;1678;Matrix Presentes LTDA;40197471000156;
+            matrix@matrix.com.br;34999999999;00112233445;S;N;S;Importação teste;24687;15555;23441;38400000;1678</p>
+
+    </div>
+
+            
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de produtos</h3>
+    <div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;ID_EXTERNO_CODGRUPOPROD;CODVOL;DESCRPROD;UNIDADE;USACODBARRASQTD;REFERENCIA;
+            TEMIPICOMPRA;TEMIPIVENDA;MARCA;REFFORN
+            <br>
+            19921222;7000000;UN;Batata Chips;M;N;912831028;20052000;N;N;Btt;9004502</p>
+
+    </div>
+
+ <br>     <h2>Maiores informações</h2>
+        <p>Para mais informações consulte o <span class="negrito-sublinhado">Manual do Sistema</span> na <span class="negrito-sublinhado">Central de Ajuda</span> e os links abaixo:</p>
+    		  <ul>
+    		    <li><a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/5874837664023-Importador-de-dados">Central de Ajuda do Importador de Dados</a></li>
+    		    <li><a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597294-Dicion%C3%A1rio-de-Dados">Central de Ajuda do Dicionário de Dados</a></li>
+    		    <li><a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603894-DBExplorer">Central de Ajuda do DBExplorer</a></li>
+    		    <li><a href="https://www.youtube.com/watch?v=ZEJWGODXRAw">[Vídeo] Criação da coluna AD_IDEXTERNO</a></li>
+    		    <li><a href="https://docs.google.com/document/d/1CaMV_ALUeHxXker2xe90iV4EC8Ifgdk0-cjNUQoMw6s/edit?usp=sharing">Dúvidas frequentes</a></li>
+    		  </ul><img class="img-logo-sankhya" src="https://www.sankhya.com.br/wp-content/uploads/2021/02/logosankhya-1.png">  </div>
+
+</body>
+</html>

@@ -1,0 +1,4076 @@
+<!DOCTYPE html> 
+<html>
+<head>
+    <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+<style>
+
+    .div001 {
+        margin-left: 250px;
+     margin-bottom: 30px;
+     text-align: justify;
+        width: 70%;
+}
+
+    .div003 {
+        margin-left: 100px;
+        margin-bottom: 30px;
+  text-align: justify;
+     width: 80%;
+        margin-top: 30px;
+}
+
+    .div002 {
+        margin-left: auto;
+        margin-right: auto;
+  text-align: justify;
+     width: 80%;
+}
+
+    .img-logo {
+        height: 300px;
+  width: 80%;
+     margin-left: 150px;
+        margin-top: 5%;
+}
+
+    .img-logo-sankhya {
+        height: 50;
+        width: 200px;
+        margin-left: 150px;
+        margin-top: 10%;
+        float: right;
+        margin-bottom: 10%;
+}
+
+    .s001 {
+     text-align: center;
+        margin-bottom: 50px;
+        color: #66cc66;
+        font-family: 'Roboto';
+}
+
+    .s002 {
+     text-align: left;
+        margin-bottom: 20px;
+        margin-left: auto;
+        margin-right: auto;
+     text-align: justify;
+        line-height: 1.5;
+     width: 80%;
+        font-family: 'Roboto';        font-size: 18px;        color: #2e3c50;}
+
+    .center-table {
+         margin-left: auto;
+         margin-right: auto;
+         margin-bottom: 50px;
+}
+
+    h2,h1,h3,h4 {
+        font-family: 'Roboto';
+        color: #66cc66;
+}
+
+    p {
+     font-family: arial, sans-serif;
+     font-size: 18px;
+        text-align: justify;
+        text-indent: 50px;
+        line-height: 1.5;
+        color: #2e3c50;
+        font-family: 'Roboto';}
+
+    li {
+     font-family: arial, sans-serif;
+        font-size: 18px;
+        text-align: justify;
+}
+
+    .p001 {
+        font-family: arial, sans-serif;
+        font-size: 18px;
+        font-style: italic;  
+        text-align: justify;
+        text-indent: 0px;
+}
+
+    .p002 {
+        margin-bottom: 50px;
+        text-align: justify;
+}
+
+    table {
+        font-family: arial, sans-serif;
+        border-collapse: collapse;
+     width: 80%;
+}
+
+    td, th {
+        border: 1px solid #0c0c0c;
+        text-align: left;
+        padding: 8px;
+}
+
+    .th-center {
+        border: 1px solid #0c0c0c;
+        text-align: center;
+        padding: 8px;
+}
+
+    tr:nth-child(even) {
+        background-color:#f2f0ef;
+}
+
+    .tr-white{
+        background-color: rgb(134, 45, 45);
+}
+
+    div.scrollmenu {
+        background-color:#f2f0ef;
+        overflow: auto;
+        white-space: nowrap;
+}
+
+.center-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 95%;
+}
+    div.scrollmenu p {
+        display: inline-block;
+        color: #2b2727;
+        text-align: left;
+        padding: 14px;
+        text-decoration: none;
+}
+
+    div.scrollmenu a:hover {
+        background-color: #777;
+}
+
+    .verde {
+        color:#66cc66;
+    font-weight: bold;
+}
+
+    .negrito {
+        font-weight: bold;
+}
+
+    .italico {
+        font-style: italic; 
+}
+    .negrito-sublinhado {
+        font-weight: bold;
+        text-decoration: underline;
+}
+    .margem30 {
+        margin-bottom: 30px;
+}
+    .margem-left-150 {
+        margin-left: 150px;
+}
+    .margem-left-100 {
+        margin-left: 100px;
+}
+
+    .justo {
+        text-align: justify;
+}
+    .centralizado {
+        text-align: center;
+}
+</style>
+</head>
+<body>
+
+    <img class="img-logo" src="http://www.sankhya.com.br/files-extras/lps/ind-manual/Topobanner.png">
+
+    <div class="s001">
+        <h2>Importador de Dados</h2>
+</div><div class="s002"> 
+
+        <h2>Introdução</h2>
+
+        <p>Este documento tem por finalidade orientar quanto às regras e forma de preenchimento 
+        das colunas dos <span class="italico">templates</span> 
+        disponíveis para serem baixados e importados no Importador de Dados.
+</p>
+        
+</div><div class="s002">
+
+        <h2>Padrão Importador</h2>
+
+        <p>Os <span class="italico">templates</span> disponíveis estão categorizados por dois padrões 
+           de importação: Os que seguem do importador e os que não seguem. 
+           Esta indicação está disponível na coluna "Padrão" da aba "Baixar <span class="italico">Templates</span>" do 
+           Importador de Dados.</p>
+
+        <p>Desta forma, os <span class="italico">templates</span> que possuírem a informação "Sim", nesta coluna, seguem 
+           o padrão do importador; já os <span class="italico">templates</span> que possuírem a informação "Não", não 
+           utilizam do padrão. Esta indicação deve ser observada, e seguida, para o correto 
+           preenchimento dos <span class="italico">templates</span>, e para o bom comportamento da importação de 
+           dados em si.</p>
+
+        <p>A seguir estão as diferenças entre os dois tipos de padrão.</p>
+
+        <h3><span class="italico">Templates</span> que seguem o padrão do importador</h3>
+
+        <p>Os <span class="italico">templates</span> que seguem o padrão possuem tratativas específicas que 
+           possibilitam, ao usuário, escolher entre importar <span class="italico">templates</span> contendo apenas as colunas 
+           essenciais, ou todas as colunas de um determinado cadastro ou movimentação.</p>
+
+        <p>Além desta, existem tratativas específicas para otimizar o preenchimento dos 
+           <span class="italico">templates</span> e a importação em si, no que tange o relacionamento de dados através das 
+           colunas iniciadas com o prefixo  "ID_EXTERNO_+[nome da coluna]".</p>
+
+        <h3><span class="italico">Templates</span> que NÃO seguem o padrão do importador</h3>
+
+        <p>Os <span class="italico">templates</span> que NÃO seguem o padrão, não possuem as tratativas 
+           específicas mencionadas para os <span class="italico">templates</span> que seguem o padrão.</p>
+
+        <p>Estes <span class="italico">templates</span> possuem apenas o ".csv" contendo todas as colunas presentes na 
+           respectiva tabela. Além disso, as tratativas para relacionamento de dados, que são as 
+           colunas iniciadas com o prefixo "ID_EXTERNO_+[nome da coluna]", não estão disponíveis 
+           para <span class="italico">templates</span> que não possuem o padrão do importador.</p>
+
+        <p>Acesse o manual do Importador de Dados <a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/5874837664023-Importador-de-dados">clicando aqui</a> para consultar mais detalhes.</p>
+
+
+        <h2 class="margem30">Relacionamento entre tabelas</h2>
+        <p>Caso o arquivo ".csv" possua colunas que fazem referência a dados de outras tabelas, a seguir estão apresentadas 
+           as formas disponíveis para uma correta importação dos arquivos.</p>
+
+        <h3>Coluna "AD_IDEXTERNO"</h3>
+
+        <p>Quando os registros do <span class="italico">template</span> a ser importado 
+        servirem de referência para relacionamento de dados 
+        com registros de outros <span class="italico">templates</span>, será necessário criar a coluna "AD_IDEXTERNO" 
+        no dicionário de dados do Sankhya Om, bem como o seu índice no banco de dados.</p>
+
+        <p>Além disso, será necessário adicionar a coluna "AD_IDEXTERNO" aos arquivos ".csv" quando os registros 
+        dos <span class="italico">templates</span> a serem importados servirem de referência para relacionamento de dados 
+        com registros de outros <span class="italico">templates</span>. A coluna deve ser criada de acordo com a imagem a seguir:</p>
+
+     <img class="center-img" style="border:2px solid black" 
+        src="https://ajuda.sankhya.com.br/hc/article_attachments/1500011197562/mceclip2.png">
+
+        <p>A coluna "AD_IDEXTERNO" também será utilizada como chave para verificar se um 
+        registro que será importado para uma determinada tabela já existe na base. Os registros já 
+        existentes serão atualizados de acordo com os dados informados no <span class="italico">template</span> ".csv", caso 
+        a opção "Atualizar os registros" tenha sido selecionada para a pergunta "Deseja atualizar 
+        os registros existentes?" na aba "Importar Dados" do Importador de Dados.</p>
+
+        <p>Caso a opção "Não atualizar" tenha sido selecionada, os registros que possuírem o 
+        valor da coluna "AD_IDEXTERNO", coincidente com algum valor na coluna de mesmo 
+        nome no ".csv", serão ignorados na importação e os dados já existentes na base serão 
+        mantidos.</p>
+
+        <p>Esta coluna deve ser utilizada para preenchimento dos <span class="italico">ID's</span> de cada um dos registros que serão importados 
+        de acordo com o sistema legado. Estes <span class="italico">ID's</span> serão a referência para a realização dos vínculos existentes 
+        entre os cadastros e movimentações a serem importados, por isso devem ser corretamente preenchidos 
+        quando forem utilizados, caso contrário os vínculos não serão realizados e irão acarretar em 
+        problemas durante a importação ou inconsistências nos dados importados.</p>
+
+        <p><a href="https://www.youtube.com/watch?v=ZEJWGODXRAw">Clique aqui</a> para visualizar um vídeo com o procedimento de criação da coluna "AD_IDEXTERNO".</p>
+
+        <p>Conforme mencionado neste documento, é recomendável criar também um índice 
+        para as colunas "AD_IDEXTERNO". Este índice, ao ser criado, irá contribuir, 
+        consideravelmente para uma melhor performance da importação, reduzindo o tempo 
+        necessário para consulta de dados relacionados aos registros que serão processados.</p>
+
+        <p>Abaixo, você poderá visualizar uma imagem com um exemplo de criação de índice 
+        para a coluna "AD_IDEXTERNO" na tabela "TGFPAR": </p>
+
+     <img class="center-img" style="border:2px solid black" 
+        src="https://ajuda.sankhya.com.br/hc/article_attachments/4410942854039/imagem.png">
+
+        <p>Para mais informações sobre a criação de índice para a coluna "AD_IDEXTERNO", 
+        você pode consultar também um post na Comunidade Sankhya, <a href="https://comunidade.sankhya.com.br/t/dica-ja-criou-seu-indice-para-melhorar-a-performance-do-legacy-generico/1210">clicando aqui</a>.</p>
+
+        <p>Para maiores informações sobre a criação de colunas no dicionário de 
+        dados <a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597294-Dicion%C3%A1rio-de-Dados">clique aqui</a> 
+        para acessar a <span class="negrito-sublinhado">Central de Ajuda</span> do Sankhya Om.</p>
+
+    </div><div class="s002">
+
+        <h3>Colunas iniciadas com "ID_EXTERNO"</h3>
+
+        <p>Os <span class="italico">templates</span> que possuírem colunas iniciadas com o prefixo  "ID_EXTERNO_+[nome da coluna]" 
+        fazem referência a coluna "AD_IDEXTERNO" de outros <span class="italico">templates</span> de tabela, por isso devem ser 
+        preenchidos com o valor do "AD_IDEXTERNO" correspondente ao registro no qual deve ser realizado o vínculo.</p>
+
+        <p>Um exemplo para esta situação é o <span class="italico">template</span> de empresas, que se relaciona 
+        com os <span class="italico">templates</span> de bairro,
+        cidade e endereço. Desta forma as colunas "ID_EXTERNO_CODBAI", "ID_EXTERNO_CODCID" e "ID_EXTERNO_CODEND" 
+        do <span class="italico">template</span> de empresas deve ser preenchido com os respectivos valores dos 
+        registros na coluna "AD_IDEXTERNO" 
+        dos <span class="italico">templates</span> correspondentes.</p>
+
+        <p>Caso seja necessário, é possível referenciar registros em um <span class="italico">template</span> utilizando, 
+        como dado para o vínculo,
+        o código do Sankhya Om. Para isso é necessário que a coluna iniciada com "ID_EXTERNO_", que não será 
+        utilizada, seja removida do arquivo ".csv"; em seu lugar deverá ser inserida a coluna (com o mesmo nome 
+        no banco de dados) correspondente ao dado a ser vinculado, bastando preenchê-la com o código do Sankhya Om 
+        do registro em questão.</p>
+
+        <p>Utilizando novamente o <span class="italico">template</span> de empresas para exemplificar essa situação, 
+        caso seja necessário 
+        utilizar o código de bairro, cidade e endereço do Sankhya Om ao invés dos <span class="italico">ID's</span> externos 
+        nos <span class="italico">templates</span> 
+        correspondentes, basta remover as colunas "ID_EXTERNO_CODBAI", "ID_EXTERNO_CODCID" e "ID_EXTERNO_CODEND" 
+        do arquivo ".csv", adicionar as colunas "CODBAI", "CODCID" e "CODEND", e preencher as mesmas com os 
+        respectivos códigos de registros que serão utilizados para realizar os vínculos.</p>
+
+    </div>
+<div class="s002">
+
+        <h2>Tipos de <span class="italico">Templates</span></h2>
+        <p>Todos os arquivos baixados serão salvos com a extensão ".zip" por contemplarem, 
+        pelo menos, um arquivo ".csv" separados por ";" e um "leia-me.html". Vale destacar que dependendo 
+        do tipo de <span class="italico">template</span> selecionado haverá mais de um arquivo ".csv", como veremos a seguir:</p>
+
+
+        <h3><span class="italico">Templates</span> de tabelas</h3>
+        <p><span class="italico">Templates</span> de tabelas são os arquivos ".zip" compostos por um arquivo ".csv" que 
+        contém as colunas a serem preenchidas e um arquivo ".html" com as 
+        instruções para o preenchimento.</p>
+
+        <h3><span class="italico">Templates</span> de entidades</h3>
+        <p><span class="italico">Templates</span> de entidades são arquivos ".zip" compostos  pelos arquivos ".csv" 
+        de um grupo de tabelas que compõem a entidade selecionada e o arquivo ".html" 
+        com as instruções para o preenchimento de cada um dos arquivos.</p>
+
+
+        <h3>Colunas dos <span class="italico">templates</span></h3>
+        <p>No momento de baixar os <span class="italico">templates</span>, o Importador de Dados oferece 
+        duas opções de <span class="italico">download</span> tanto para 
+        <span class="italico">templates</span> de tabela, quanto 
+        para os <span class="italico">templates</span> de entidades. São elas:</p>
+         
+        <h4><span class="italico">Template</span> apenas com as colunas essenciais</h4>
+        <p>O arquivo ".zip" baixado irá conter um arquivo leia-me ".html" e o(s) 
+        <span class="italico">template(s)</span> ".csv" com as colunas essenciais da tabela ou entidade selecionada.</p>
+         
+        <h4><span class="italico">Template</span> com todas as colunas</h4>
+        <p>O arquivo ".zip" irá conter um arquivo leia-me ".html" e o(s) 
+        <span class="italico">template(s)</span> ".csv" com todas as colunas da tabela ou entidade selecionada.</p>
+
+        <h2>Busca CEP</h2>
+        <p>A fim de se gerar ganho no processo de preenchimento e importação de dados, 
+        os <span class="italico">templates</span> marcados como "Padrão" poderão utilizar o serviço de Busca CEP para o preenchimento automático de dados de Endereço, Cidade e Bairro.</p>
+
+        <p>Através desta funcionalidade, as colunas referentes a endereço, bairro e cidade deixam de ser essenciais.</p>
+
+        <p>Assim, antes de realizar a importação, selecione primeiramente, qual regra abaixo será considerada para realizar a importação de endereço: <span class="negrito">Como deseja realizar a importação de Endereço?</span></p>
+
+        <span class="negrito">Utilizar Correios priorizando a planilha:</span>
+        O Importador de Dados utilizará dos dados preenchidos na planilha de importação. Caso não encontre, e o CEP esteja preenchido, irá aplicar o serviço Busca CEP do Correios.
+
+ <br>        <span class="negrito">Utilizar os Correios priorizando os Correios:</span>
+        O Importador de Dados aplicará o serviço Busca CEP dos Correios. Sempre que o serviço de Busca CEP dos Correios retornar informação, a mesma será utilizada.
+
+ <br>        <span class="negrito">Utilizar somente planilha:</span>
+         O Importador de Dados não utilizará do serviço Busca CEP dos Correios, realizando a importação conforme dados da planilha.
+
+        <h2>Arquivo Leia-me</h2>
+        <p> O arquivo leia-me fornece uma descrição completa de cada uma das colunas a serem preenchidas 
+        no arquivo ".csv" da tabela. No caso dos <span class="italico">templates</span> de entidade 
+        as informações abrangem cada 
+        um dos arquivos que a compõem. Essa descrição inclui:</p> 
+
+        <span class="negrito">Coluna:</span>
+        Representa o nome da coluna na tabela.
+
+ <br>        <span class="negrito">Tipo:</span>
+        Representa o tipo de dado que deve ser preenchido na coluna.
+
+ <br>        <span class="negrito">Tamanho:</span>
+        Representa o limite máximo de caracteres que é permitido na coluna.
+
+ <br>        <span class="negrito">Descrição:</span>
+        Apresenta uma breve descrição da coluna.
+
+ <br>        <span class="negrito">Essencial:</span>
+        Se marcada com um "X", o preenchimento da coluna no ".csv" é essencial.
+
+ <br>        <span class="negrito">Valor <span class="italico">default</span>:</span>
+        Informa se existe um valor <span class="italico">default</span> para a coluna caso não seja informado nenhum dado.
+        Para as colunas que não possuem um valor padrão a linha da coluna estará vazia. 
+
+ <br> 	   <span class="negrito">Valores permitidos / Descrição:</span>
+        Quando existe uma lista de valores permitidos, o campo só poderá receber um dos valores listados.		   Esta coluna apresenta os valores seguidos de suas respectivas descrições (separados por "->"). 		   Exemplo: N -> Não. Apenas o valor deve ser preenchido no <span class="italico">template</span> ".csv".
+
+ <br>        <h2>Informações do(s) <span class="italico">template(s)</span></h2>
+        <p>A seguir estão as informações das colunas que compõem 
+        a(s) tabela(s) do <span class="italico">template</span> baixado.</p>
+</div>
+    
+    <div class="s002">
+        <h2><span class="italico">Template</span> de produtos</h2>
+		   <p>A tabela a seguir apresenta as descrições das colunas 			  existentes no <span class="italico">template</span> da tabela de produtos:</p>    </div><table class="center-table">
+  <tr>
+        <th class="th-center" colspan="7">Tabela: TGFPRO (Produtos) </td>
+</tr>
+  <tr class="tr-white">
+    <th>Coluna</th>
+    <th class="centralizado">Tipo</th>
+    <th>Tamanho</th>
+    <th>Descrição</th>
+    <th>Essencial</th>
+    <th>Valor <span class="italico">default</span></th>
+    <th>Valores permitidos / Descrição</th>
+</tr>
+  <tr>
+<td>AD_IDEXTERNO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">256</td>
+<td>Id do Sistema de Origem</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODGRUPOPROD</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Grupo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ID_EXTERNO_CODGRUPOPROD</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">256</td>
+<td>Id do Grupo do Sistema de Origem</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODVOL</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">6</td>
+<td>Unidade padrão</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DESCRPROD</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">100</td>
+<td>Descrição</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>TEMIPICOMPRA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tem IPI na compra?</td>
+<td class="centralizado">x</td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TEMIPIVENDA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tem IPI na venda?</td>
+<td class="centralizado">x</td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>UNIDADE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Unid. de Medida</td>
+<td class="centralizado">x</td>
+<td>'MM' </td>
+<td>CM -> CM<br>M -> M<br>MM -> MM</td>
+  </tr>
+  <tr>
+<td>USACODBARRASQTD</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Cód.Barras com quantidade</td>
+<td class="centralizado">x</td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>USOPROD</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Usado como</td>
+<td class="centralizado">x</td>
+<td>'V'</td>
+<td>1 -> Subproduto<br>2 -> Prod.Intermediário<br>4 -> Demonstração<br>B -> Brinde<br>C -> Consumo<br>D -> Revenda (por fórmula)<br>E -> Embalagem<br>F -> Brinde (NF)<br>I -> Imobilizado<br>M -> Matéria prima<br>O -> Outros insumos<br>P -> Em Processo<br>R -> Revenda<br>T -> Terceiros<br>V -> Venda (fabricação própria)</td>
+  </tr>
+  <tr>
+<td>MARCA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">20</td>
+<td>Marca</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NCM</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>NCM</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>REFERENCIA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">15</td>
+<td>Referência</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>REFFORN</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Referência do Fornecedor</td>
+<td class="centralizado">x</td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>AD_GRUPOICMSPROD</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Grupo ICMS do Produto</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>AGRUPCOMPMINIMO</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Agrupamento Mínimo</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>ALERTAESTMIN</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Alerta estoque mínimo</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>APLICASAZO</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Aplica Sazonalidade</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>APRESDETALHE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Apresenta tela de detalhes</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>APRESFORM</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Apresenta em fórmulas de composição</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>AP1RCTEGO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Produto constante no apêndice I do RCTE/GO?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>ARMAZELOTE</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Armazena por Lote</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>ARREDAGRUP</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Arredondamento para Agrupamento</td>
+<td class="centralizado"></td>
+<td>0.5 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>ATIVO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Ativo</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>BALANCA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Utiliza balança</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CALCDIFAL</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Calcular DIFAL ?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CALCULOGIRO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Calcular giro pelo agendador</td>
+<td class="centralizado"></td>
+<td>'E' </td>
+<td>E -> Não<br>G -> Sim</td>
+  </tr>
+  <tr>
+<td>CAT1799SPRES</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Ressarcimento de ST (CAT-17/99)?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CODBARBALANCA</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Cód.Barras Balança por Unidade</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CODBARCOMP</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Conferência por Codigo de Barras Composto</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CODCENCUS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Centro Resultado</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODEXNCM</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Cód. Exceção NCM</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODMOEDA</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Moeda p/ preço</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODNAT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Natureza</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPROD</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Código</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPROJ</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Projeto</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODUSU</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Cód. Usuário</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>CONFCEGAPESO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Conferência cega por peso</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CONFERE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Confere por Cód. Barra</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CONTROLADO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Controlado</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>DESVIOMAX</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Desvio Máximo</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>DIMENSOES</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Informar dimensões</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>DTALTER</td> 
+<td class="centralizado">DATE</td>
+<td class="centralizado"></td>
+<td>Data de Alteração<br>(Exemplo: 31/12/2021 23:59:59)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DTVALDIF</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Dt.Val. diferentes na armazenagem</td>
+<td class="centralizado"></td>
+<td>'X' </td>
+<td>M -> Apenas datas dentro do mesmo mês<br>N -> Nunca aceitar datas diferentes<br>Q -> Apenas datas dentro da mesma quinzena<br>S -> Apenas datas dentro da mesma semana<br>X -> Aceitar datas diferentes</td>
+  </tr>
+  <tr>
+<td>ENQREINTEGRA</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Enquadrado no Reintegra/Prev.?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>ESTMAXQTD</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Estoque Máximo</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>ESTSEGQTD</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Estoque de Segurança</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>FIXOAGENDA</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Fixar na agenda</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>FLEX</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>FLEX</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td></td>
+  </tr>
+  <tr>
+<td>GERAPLAPROD</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Plan. Produção pelo Est. Mínimo</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>GRUPOCOFINS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Grupo COFINS</td>
+<td class="centralizado"></td>
+<td>'TODOS' </td>
+<td></td>
+  </tr>
+  <tr>
+<td>GRUPOCSSL</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Grupo CSLL</td>
+<td class="centralizado"></td>
+<td>'TODOS' </td>
+<td></td>
+  </tr>
+  <tr>
+<td>GRUPOPIS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Grupo PIS</td>
+<td class="centralizado"></td>
+<td>'TODOS' </td>
+<td></td>
+  </tr>
+  <tr>
+<td>HRDOBRADA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Hora Dobrada</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>ICMSGERENCIA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Considerar débito ICMS nas consultas gerenciais?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>IDENCORRELATO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Identificação de Correlato</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>IDENCOSME</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Identificação de Cosmecêutico</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>IMPETIQCONF</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Imprime etiqueta de volumes na conferência</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>IMPLAUDOLOTE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Imprime laudo por lote</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>IMPORDEMCORTE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Imprime ordem de corte</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>INFPUREZA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Informa % Pureza e % Germinação</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>INTEGRAECONECT</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Integrar com EConect</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>LISTALPM</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Lista de Procedimentos Médicos</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>LOCAL</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Local</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>LOTECOMPMINIMO</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Compra Mínima</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>MVAAJUSTADO</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% MVA Ajustado</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>ONEROSO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Oneroso</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>PADRAO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Produto padrão</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>PERCCMTEST</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Carga Média Trib. Estadual</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCCMTFED</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Carga Média Trib. Federal</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCCMTIMP</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Carga Média Trib. Importação</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCCMTMUN</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Carga Média Trib. Municipal</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCCMTNAC</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Carga Média Trib. Nacional</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCINSS</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% INSS</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERMCOMPPROD</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Permite comprar este produto?</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>PESOBRUTO</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Peso bruto</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>PESOLIQ</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Peso líquido</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>PRODFALTA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Produto em Falta</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>PRODUTONFE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Cód. Produto p/ NF-e/NFC-e/CF-e</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td>0 -> Código do Produto<br>1 -> Referência</td>
+  </tr>
+  <tr>
+<td>PROMOCAO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Promoção</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>QTDNFLAUDOSINT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Qtd. Notas entre laudos internos</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>RASTRESTOQUE</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Rastreamento de Estoques</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>C -> Rastrear com Controle<br>L -> Rastrear com Controle e Local<br>N -> Sem rastreamento<br>O -> Rastrear com Local<br>S -> Rastrear</td>
+  </tr>
+  <tr>
+<td>RECUPAVARIA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Recuperação de Avaria?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>REDBASEINSS</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Red. Base INSS</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td></td>
+  </tr>
+  <tr>
+<td>REFMERCMED</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Referência no Mercado de Medicamento</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>REGRAWMS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Regras de WMS</td>
+<td class="centralizado"></td>
+<td>'O' </td>
+<td>F -> FIFO<br>O -> Ordem</td>
+  </tr>
+  <tr>
+<td>REMETER</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Remeter?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>D -> Dependente<br>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>SOLCOMPRA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Solicita compra?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>STATUSMED</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Status do produto</td>
+<td class="centralizado"></td>
+<td>0 </td>
+<td>0 -> Não classificado<br>1 -> Retirado do Mercado<br>2 -> Descontinuado<br>3 -> Não Faz Mais Parte do Mix</td>
+  </tr>
+  <tr>
+<td>TEMCIAP</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Atualizar CIAP?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TEMCOMISSAO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Calcular comissão</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TEMCREDPISCOFINSDEPR</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tem Créd. PIS/COFINS sobre Deprec. mensal?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TEMICMS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Calcular ICMS?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TEMINSS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tem INSS?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TEMIRF</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tem IRF</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TEMISS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tem ISS</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>I -> Isento<br>N -> Não tributado<br>S -> Tributado</td>
+  </tr>
+  <tr>
+<td>TEMMEDICAO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Realiza controle por medição</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TEMRASTROLOTE</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Tem Rastro do Lote</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TERMOLABIL</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Termolábil</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TIPCONTEST</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tipo de controle de estoque</td>
+<td class="centralizado"></td>
+<td>'N'</td>
+<td>E -> Série<br>G -> Grade<br>I -> Livre<br>L -> Número do lote<br>N -> Sem controle adicional<br>P -> Parceiro<br>S -> Lista<br>V -> Data da validade</td>
+  </tr>
+  <tr>
+<td>TIPCONTESTWMS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Usa controle adicional no WMS ?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td></td>
+  </tr>
+  <tr>
+<td>TIPGTINNFE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>EAN/GTIN Produto p/ NF-e</td>
+<td class="centralizado"></td>
+<td>2 </td>
+<td>0 -> Não Informar<br>1 -> Código do Produto<br>2 -> Referência<br>3 -> Código de Barras Estoque<br>4 -> Cód.Barras da Unid.Alternativa ou a Referência</td>
+  </tr>
+  <tr>
+<td>TIPOCONTAGEM</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Tipo de Contagem</td>
+<td class="centralizado"></td>
+<td>'D' </td>
+<td>C -> Contagem cumulativa<br>D -> Considerar configuração<br>P -> Contagem única por produto<br>Q -> Contagem cumulativa com qtd</td>
+  </tr>
+  <tr>
+<td>TIPOKIT</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tipo de Kit</td>
+<td class="centralizado"></td>
+<td></td>
+<td>D -> Composição Padrão<br>P -> Composição Personalizada</td>
+  </tr>
+  <tr>
+<td>USAIMPAGRUPMIN</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Imprimir Etiqueta de Volume por Agrupamento Mínimo</td>
+<td class="centralizado"></td>
+<td>'S' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>USALOCAL</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Usa local</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>USASERIESEPWMS</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Coletar Série na Conferência de Expedição do WMS?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>USASTATUSLOTE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Usa Status de Lote</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>UTILIZAWMS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Controlado pelo WMS</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>UTILSMARTCARD</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Utiliza SmartCard?</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>VALCAPM3</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Validar capac.produção diária em M3</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td></td>
+  </tr>
+  <tr>
+<td>VALCBGLOBAL</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Valida Cód. Barra de Nro Série Global</td>
+<td class="centralizado"></td>
+<td>'N' </td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>ACRESCMAX</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Acréscimo Máximo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>AD_CATEG</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>[Category type]</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> Category S<br>10 -> Category H<br>2 -> Category P<br>3 -> Category N<br>4 -> Category V<br>5 -> Category A<br>6 -> Category C<br>7 -> Category E<br>8 -> Category M<br>9 -> Category F</td>
+  </tr>
+  <tr>
+<td>AD_CIENTIFICO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">400</td>
+<td>[Cientifico completo]</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>AD_ORIGDEPLOY</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">100</td>
+<td>Origem do dado via Deploy Agent</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>AD_PILAR</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>[Pilar]</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> GRC<br>2 -> Inativo<br>3 -> Observabilidade<br>4 -> Segurança</td>
+  </tr>
+  <tr>
+<td>AD_REFERENCIA_COMPLETA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">100</td>
+<td>[Referência Completa]</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>AD_SIGLA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>[Sigla]</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> XDR<br>10 -> Audit<br>11 -> LGPD / GDPR<br>12 -> IAM / SSO<br>13 -> Vulnerability Management<br>14 -> VPAM<br>15 -> PAM<br>16 -> Remote Support<br>17 -> Brand Protection<br>18 -> API Security<br>19 -> OT Visibility<br>2 -> Inativo<br>20 -> Packet Analysis<br>21 -> Market Monitoring<br>22 -> Secure Wi-Fi<br>23 -> NDR<br>24 -> NGFW / UTM<br>25 -> Créditos e Licenciamento<br>26 -> Email Security<br>27 -> Patch Management<br>28 -> Network Observability<br>29 -> BAS / Pentest<br>3 -> Controls<br>30 -> Backup<br>31 -> Backup M365<br>32 -> Bot Management<br>33 -> CASB<br>34 -> CDR<br>35 -> CWPP<br>36 -> Container Security<br>37 -> DAM<br>38 -> DDoS<br>39 -> DLP<br>4 -> IR<br>40 -> DMARC<br>41 -> DNS Security<br>42 -> DRP<br>43 -> DSF<br>44 -> DSP<br>45 -> DSPM<br>46 -> Data Classification<br>47 -> EPP / EDR<br>48 -> General Purpose HSM<br>49 -> IAM<br>5 -> BCM<br>50 -> IPS<br>51 -> MDR<br>52 -> MFA<br>53 -> Microssegmentação<br>54 -> NGFW<br>55 -> NPB / TAP<br>56 -> NSPM<br>57 -> Network Encryptor<br>58 -> OT Detection<br>59 -> Payment HSM<br>6 -> IRM / ERM<br>60 -> Phishing<br>61 -> RMM<br>62 -> SASE / SSE<br>63 -> SIEM<br>64 -> SWG<br>65 -> Serviços Profissionais<br>66 -> Threat Intelligence<br>67 -> UEM / MDM<br>68 -> VPN<br>69 -> WAF / DAM<br>7 -> Policy Management<br>70 -> WAF / WAAP<br>71 -> ZTNA<br>8 -> Compliance<br>9 -> TPRM</td>
+  </tr>
+  <tr>
+<td>AD_SOLICOMPRA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>Solicita Compra?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>AD_SOLUCAO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>[Solução]</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> Acesso Privilegiado de Terceiros<br>10 -> Gestão de Acesso Privilegiado<br>11 -> Gestão de Compliance Regulatório<br>12 -> Gestão de Frameworks e Controles<br>13 -> Gestão de Identidade e SSO<br>14 -> Gestão de Patches<br>15 -> Gestão de Políticas<br>16 -> Gestão de Risco de Terceiros<br>17 -> Gestão de Risco Integrado<br>18 -> Gestão de Vulnerabilidades<br>19 -> Inativo<br>2 -> Acesso Remoto e Suporte<br>20 -> Monitoramento de Mercado Financeiro<br>21 -> Observabilidade de Rede<br>22 -> Privacidade e Proteção de Dados Pessoais<br>23 -> Proteção de E-mail<br>24 -> Proteção de Marca e Takedown<br>25 -> Resposta a Incidentes<br>26 -> Segurança de API<br>27 -> Segurança de Rede Sem Fio<br>28 -> Visibilidade de Ativos OT e ICS<br>29 -> Acesso de Confiança Zero<br>3 -> Análise de Tráfego e Pacotes<br>30 -> Anti-phishing<br>31 -> Autenticação Multifator<br>32 -> Autenticação de Domínio de E-mail<br>33 -> Backup e Recuperação Corporativa<br>34 -> Backup e Recuperação de M365<br>35 -> Classificação de Dados<br>36 -> Criptografia de Rede<br>37 -> Criptografia e Gestão de Chaves<br>38 -> Detecção de Ameaças em OT<br>39 -> Detecção e Resposta Gerenciada<br>4 -> Auditoria Interna<br>40 -> Detecção e Resposta em Nuvem<br>41 -> Firewall de Aplicação Web<br>42 -> Gateway Web Seguro<br>43 -> Gestão Unificada de Dispositivos<br>44 -> Gestão de Bots<br>45 -> Gestão de Eventos e Informações de Segurança<br>46 -> Gestão de Política de Firewall<br>47 -> Inteligência de Ameaças<br>48 -> Monitoramento e Gestão Remota<br>49 -> Network Packet Broker e TAP<br>5 -> Continuidade de Negócios<br>50 -> Pentest Automatizado e Simulação de Ataque<br>51 -> Postura de Segurança de Dados<br>52 -> Prevenção de Vazamento de Dados<br>53 -> Proteção contra DDoS<br>54 -> Proteção contra Risco Digital<br>55 -> Proteção de Cargas de Trabalho<br>56 -> Proteção e Detecção de Endpoint<br>57 -> Secure Access Service Edge<br>58 -> Segmentação e Microssegmentação<br>59 -> Segurança de Acesso à Nuvem<br>6 -> Créditos e Licenciamento de Programas MSSP<br>60 -> Segurança de Banco de Dados<br>61 -> Segurança de Contêiner e Kubernetes<br>62 -> Segurança de DNS<br>63 -> Serviços Profissionais e Suporte Técnico<br>64 -> VPN Corporativa<br>7 -> Detecção e Resposta de Rede<br>8 -> Detecção e Resposta Estendida<br>9 -> Firewall de Próxima Geração</td>
+  </tr>
+  <tr>
+<td>AD_TECNOLOGIA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>[Tecnologia]</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> Compliance e Auditoria<br>10 -> Resiliência e Continuidade<br>11 -> Risco Digital e Marca<br>12 -> Segurança de Aplicação e API<br>13 -> Segurança de E-mail<br>14 -> Segurança de Endpoint<br>15 -> Segurança de Rede<br>16 -> Segurança OT e IoT<br>17 -> Acesso Seguro e Borda<br>18 -> Segurança de Dados<br>19 -> Segurança em Nuvem<br>2 -> Detecção e Resposta<br>20 -> Teste e Performance de Rede<br>3 -> Gestão de Exposição<br>4 -> Gestão de Risco<br>5 -> Gestão e Suporte de TI<br>6 -> Identidade e Acesso<br>7 -> Inativo<br>8 -> Observabilidade<br>9 -> Privacidade</td>
+  </tr>
+  <tr>
+<td>AD_TIPGRUPO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>[Tipo do Grupo]</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> HARDWARE<br>10 -> CONSULTORIA<br>11 -> FRETE E OUTROS<br>2 -> HAAS - LOCACAO<br>3 -> LICENCA<br>4 -> SUBSCRICAO SAAS<br>5 -> SUPORTE<br>6 -> PROFESSIONAL SERVICES<br>7 -> SERVICO GERENCIADO<br>8 -> TREINAMENTO<br>9 -> BANCO DE HORAS<br>99 -> INATIVOS</td>
+  </tr>
+  <tr>
+<td>AD_TPSKU</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>[Tipo do SKU]</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> Banco de Horas<br>10 -> Subscrição (SaaS)<br>11 -> Suporte<br>12 -> Treinamento<br>13 -> Frete / Outros<br>2 -> Consultoria<br>3 -> Frete/Outros<br>4 -> HaaS (Locação)<br>5 -> Hardware<br>6 -> Inativar<br>7 -> Licença<br>8 -> Professional Services<br>9 -> Serviço Gerenciado</td>
+  </tr>
+  <tr>
+<td>AGRUPMIN</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Agrupamento mínimo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ALIQFECOP</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Alíquota FECOP</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ALIQFETHAB</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Alíquota FETHAB</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ALIQGERAL</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Alíquota Geral</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ALIQICMSINTEFD</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Alíquota Interna de ICMS</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ALIQIMP</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>ALIQIMP</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ALIQINTERNACAT42</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Alíquota interna para CAT42</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ALIQNAC</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>ALIQNAC</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ALTURA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Altura</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>APLICACAO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Aplicações</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>APURAPRODEPE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Cód. Apur. Inc. PRODEPE/FUNCRESCE</td>
+<td class="centralizado"></td>
+<td></td>
+<td>01 -> Sem incentivo<br>02 -> Com incentivo</td>
+  </tr>
+  <tr>
+<td>ARREDPRECO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10,2</td>
+<td>Múltiplo p/ Preço</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ATUNUVERSAO</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Atualizar versão</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>BLOQVENDAFRAC</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Bloquear venda fracionada?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CALCFUNTTELPRO</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Calcular FUNTTEL?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CALCFUSTPRO</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Calcular FUST?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CALRUPTURAESTOQUE</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Calcula Ruptura de Estoque?</td>
+<td class="centralizado"></td>
+<td>'N'</td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CAMADAS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Camadas</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CARACTERISTICAS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">4000</td>
+<td>Características</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CARENCIA</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Carência (dias)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CIENTIFICO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">80</td>
+<td>Nome científico</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CLASSEAGT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Classe do agrotóxico</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CLASSETOX</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Classe tóxica</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CLASSIFCESSAOOBRA</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Classificação Cessão M.d.Obra</td>
+<td class="centralizado"></td>
+<td></td>
+<td>100000001 -> Limpeza, conservação ou zeladoria<br>100000002 -> Vigilância ou segurança<br>100000003 -> Construção civil<br>100000004 -> Serviços de natureza rural<br>100000005 -> Digitação<br>100000006 -> Preparação de dados para processamento<br>100000007 -> Acabamento<br>100000008 -> Embalagem<br>100000009 -> Acondicionamento<br>100000010 -> Cobrança<br>100000011 -> Coleta ou reciclagem de lixo ou de resíduos<br>100000012 -> Copa<br>100000013 -> Hotelaria<br>100000014 -> Corte ou ligação de serviços públicos<br>100000015 -> Distribuição<br>100000016 -> Treinamento e ensino<br>100000017 -> Entrega de contas e de documentos<br>100000018 -> Ligação de medidores<br>100000019 -> Leitura de medidores<br>100000020 -> Manutenção de instalações, de máquinas ou de equipamentos<br>100000021 -> Montagem<br>100000022 -> Operação de máquinas, de equipamentos e de veículos<br>100000023 -> Operação de pedágio ou de terminal de transporte<br>100000024 -> Operação de transporte de passageiros<br>100000025 -> Portaria, recepção ou ascensorista<br>100000026 -> Recepção, triagem ou movimentação de materiais<br>100000027 -> Promoção de vendas ou de eventos<br>100000028 -> Secretaria e expediente<br>100000029 -> Saúde<br>100000030 -> Telefonia ou telemarketing<br>100000031 -> Trabalho temporário na forma da Lei nº 6.019, de janeiro de 1974</td>
+  </tr>
+  <tr>
+<td>CLASSUBTRIB</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Classificação Substituição Tributária</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> Açucar de cana<br>10 -> Tintas e vernizes e outras mercadorias<br>11 -> Veículos automotores<br>12 -> Outros<br>13 -> Lâmina de Barbear, Aparelho de Barbear Descart.e Isqueiro<br>14 -> Peças, componentes e acessórios de produtos autopropulsados<br>15 -> Materiais de construção, acabamento, bricolagem ou adorno<br>16 -> Ferramentas<br>17 -> Material de Limpeza<br>18 -> Material Elétrico<br>19 -> Máquinas e aparelhos mecânicos, elétricos, eletromecânicos e automáticos<br>2 -> Carne bovina, bufalina e suína<br>20 -> Máquinas e Ferramentas<br>3 -> Cerveja/chope/refr., água mineral/pot. envasada e gelo<br>4 -> Cigarros e outros produtos derivados do fumo<br>5 -> Cimento<br>6 -> Derivados de petróleo, lubrificantes e outros produtos<br>7 -> Medicamentos e outros produtos<br>8 -> Pneumáticos, câmaras de ar e protetores de borracha<br>9 -> Sorvetes</td>
+  </tr>
+  <tr>
+<td>CNAE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>CNAE</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CNPJFABRICANTE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">14</td>
+<td>CNPJ do Fabricante da Mercadoria</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODAGREGACAO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">20</td>
+<td>Cód. de Agregação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODANP</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Código ANP</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODANVISA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">13</td>
+<td>Cód. ANVISA</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODAREASEP</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Cód.Área Separação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODATIVREINTEGRA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">8</td>
+<td>Código Atividade Reintegra</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODAUTCODIF</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">21</td>
+<td>Autorização CODIF</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODBARDIFGTIN</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Código de Barras diferente do padrão GTIN</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODBARTRIBDIFGTIN</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Código de Barras da Un. Trib. diferente do padrão GTIN</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODBENEFNAUF</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>Cód. de Benefício Fiscal na UF</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCAT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Categoria</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCLASTRIBNAC</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>Código Classificação Tributária Nacional</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCOMP</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Componente do Serviço</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCONFKIT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Código Configuração Kit</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCOS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Status OS</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCPR</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Classificação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCPRB</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">8</td>
+<td>Cód. Atividade CPRB (Reintegra/Prev.)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCTACTB</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Conta contábil 1</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCTACTBEFD</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Conta Contábil para EFD</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCTACTB2</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Conta contábil 2</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCTACTB3</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Conta contábil 3</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODCTACTB4</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Conta contábil 4</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODENQIPIENT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Código Enq. Legal IPI Entrada</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODENQIPISAI</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Código Enq. Legal IPI Saída</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODESPECST</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>CEST - Código Especificador ST</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODFAB</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Cód. Fabricante</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODFCI</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">36</td>
+<td>Código da FCI</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODFILTRO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Filtro p/ Cálc.Custo baseado no Financeiro</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODFILTROCTA</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Filtro p/ Cálc.Custo baseado em Lanç. Contábeis</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODFILTROREQ</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Filtro p/ Cálc.Custo baseado na Requisição</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODFORMAPONTA</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Fórmula Apontamento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODFORMPREC</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Fórmula de precificação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODGAR</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Extensão de garantia</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODGENERO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Gênero</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODGPROD</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Grupo Produção</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODICMSFAST</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Alíquota ICMS do Fast Service</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODIDCNAE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Código ID CNAE</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODIGONFCOM</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>Cód. Item NFCom</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODINDOPERPROD</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>Código Indicador de Operação de Fornecimento (indoper)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODIPI</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>IPI</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODLOCALPADRAO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Local Padrão</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODLST</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Tipo de Serviço</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODMARCA</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Marca</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODNATREND</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Código Natureza Rendimento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODNBS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">9</td>
+<td>Código NBS</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPAIS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>País de origem</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPARCCONSIG</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Parceiro Consignante</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPARCFORN</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Parceiro Fornecedor preferencial</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPAT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Princ. Ativo Medicamento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPRODAGRUPAPT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Produto/Serviço p/ agrupar apontamento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPRODAGRUPAPTENC</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Produto/Serviço p/ agrupar apontamento de encarregado</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPRODROI</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Número do Item (Portaria 384/01)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPRODSUBKIT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Código do Produto Substituto do Kit</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODPRODSUBST</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Código do Produto Substituto</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODREGMAPA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">20</td>
+<td>Registro no M.A.P.A</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODRFA</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Regra armazenagem</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODSERVTELECOM</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Cód. Serviço de Telecomunicação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODTAB</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Tabela c/ base p/ substituição na venda</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODTER</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Classe Terapêutica</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODTRIBMUNISS</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">20</td>
+<td>Cód. Trib. Município NFS-e</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODVOLCOMPRA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">6</td>
+<td>Unid. Compra</td>
+<td class="centralizado"></td>
+<td>'0'</td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODVOLFETHAB</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">6</td>
+<td>Unidade Padrão p/ FETHAB</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODVOLKANBAN</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">6</td>
+<td>Unidade de movimentação padrão</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODVOLPESOVAR</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">6</td>
+<td>Unidade de separação para produtos com peso variável</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODVOLPLAN</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">6</td>
+<td>Unid. Planejamento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODVOLRES</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">6</td>
+<td>Unidade para Resumo de Entrega</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CODVTP</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Meio de transporte</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>COMERCIALIZACAOAGRI</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Comercialização Agrícola?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>COMGER</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Comissão gerente</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>COMPLDESC</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">100</td>
+<td>Complemento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>COMPONOBRIG</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Validação de componentes</td>
+<td class="centralizado"></td>
+<td></td>
+<td>I -> Qtd.Iguais<br>N -> Opcional<br>S -> Obrigatório</td>
+  </tr>
+  <tr>
+<td>COMVEND</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Comissão vendedor</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CONCENTRACAO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Concentração</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CONESTORIGPROD</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Controla estoque por origem de produto</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CONSPRODCAT42</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Considerar produto na geração da Cat 42?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CONTROLMEDIC</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Realiza controle por medição</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>CONVERVOL</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Conversão de Volume</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CORFONTCONSPRECO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Cor da Fonte</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CORFUNDOCONSPRECO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Cor do Fundo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>CREDPISCOFINSAQUIPAR</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">2</td>
+<td>Parcelas Créd. PIS/COFINS sobre Aquisição</td>
+<td class="centralizado"></td>
+<td></td>
+<td>12 -> 12 Parcelas<br>48 -> 48 Parcelas</td>
+  </tr>
+  <tr>
+<td>CSTIPIENT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Código Sit.Trib.IPI Entrada</td>
+<td class="centralizado"></td>
+<td></td>
+<td>-1 -> (-1)-Não sujeita ao IPI<br>0 -> 00-Entrada c/Recuperação de Crédito<br>1 -> 01-Entrada c/Alíquota zero<br>2 -> 02-Entrada Isenta<br>3 -> 03-Entrada Não Tributada<br>4 -> 04-Entrada Imune<br>49 -> 49-Outras Entradas<br>5 -> 05-Entrada c/Suspensão</td>
+  </tr>
+  <tr>
+<td>CSTIPISAI</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Código Sit.Trib.IPI Saída</td>
+<td class="centralizado"></td>
+<td></td>
+<td>-1 -> (-1)-Não sujeita ao IPI<br>50 -> 50-Saída Tributada<br>51 -> 51-Saída c/Alíquota zero<br>52 -> 52-Saída Isenta<br>53 -> 53-Saída Não Tributada<br>54 -> 54-Saída Imune<br>55 -> 55-Saída c/Suspensão<br>99 -> 99-Outras Saídas</td>
+  </tr>
+  <tr>
+<td>CULTURA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">80</td>
+<td>Nome da cultura</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DECCUSTO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Decimais para o custo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DECQTD</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Decimais para quantidade</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DECVLR</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Decimais para o valor</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DESCMAX</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Desconto Máximo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DESCMAXFLEX</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Desconto Máximo Flex</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DESCPRODDRCST</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Desconsiderar produto na geração da DRCST?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>DESCRANP</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">95</td>
+<td>Descrição ANP</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DESCRPRODNFE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">50</td>
+<td>Descrição para NFE</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DESCVENCONSUL</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Desconsiderar nos result. venda consultiva</td>
+<td class="centralizado"></td>
+<td>'N'</td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>DESDESCCALCPIS</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Desconsiderar desconto no cálculo de PIS/COFINS?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>DESVIOMAXTOLCONFSEP</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Desvio máximo tolerado na conferência da separação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DESVIOMINTOLCONFSEP</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Desvio mínimo tolerado na conferência da separação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DIASEXPEDICAO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Dias para Expedição</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DOSAGEM</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Dosagem indicada</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DOSAGEMPOR</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Qtd.Hectares/dosagem</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DTALTEREMQ</td> 
+<td class="centralizado">DATE</td>
+<td class="centralizado"></td>
+<td>Data de Alteração (Estoque Máximo)<br>(Exemplo: 31/12/2021 23:59:59)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DTALTERESQ</td> 
+<td class="centralizado">DATE</td>
+<td class="centralizado"></td>
+<td>Data de Alteração (Estoque de Segurança)<br>(Exemplo: 31/12/2021 23:59:59)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>DTSUBST</td> 
+<td class="centralizado">DATE</td>
+<td class="centralizado"></td>
+<td>Data da Substituição do Produto<br>(Exemplo: 31/12/2021 23:59:59)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ENDIMAGEM</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">200</td>
+<td>Endereço da Imagem</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ENDMODROTULO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">255</td>
+<td>Endereço do Modelo do Rótulo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>EPOCAAPLIC</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">120</td>
+<td>Época de aplicação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ESPESSURA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Espessura/Profundidade</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ESTMAX</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Estoque Máximo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ESTMAXDIAS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Estoque Máximo (dias úteis)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ESTMIN</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Estoque Mínimo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ESTSEGDIAS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Estoque de Segurança (dias úteis)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>EXCLUIRCONF</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Excluir do processo de conferência</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>EXIGEBENEFIC</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Exige beneficiamento</td>
+<td class="centralizado"></td>
+<td>'N'</td>
+<td></td>
+  </tr>
+  <tr>
+<td>EXIGELASTROCAMADAS</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Exige Lastro e Camadas</td>
+<td class="centralizado"></td>
+<td>'S'</td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>FABRICANTE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">80</td>
+<td>Fabricante</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>FATTOTAL</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Faturar Total</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>FORMULACAO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">180</td>
+<td>Formulação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>FRAGMENTALOTE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Fragmenta lote no envio para separação</td>
+<td class="centralizado"></td>
+<td>'N'</td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>GERIMPNRETREINFAQ</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Gera Imposto não-retido evento 2055 da EFD-Reinf?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>GRUPODESCPROD</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">15</td>
+<td>Grupo Desconto</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>GRUPOIBSCBS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Grupo IBS/CBS</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>GRUPOICMS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Grupo ICMS</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>GRUPOICMS2</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Grupo de ICMS 2</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>GRUPOIS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Grupo IS</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>GRUPOQUIMICO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Grupo químico</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>GRUPOTRANSG</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Grupo transg.</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>HOMEPAGE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">255</td>
+<td>Home Page</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>IDENOTC</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Identificação de OTC</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>IDENPORTARIA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Identificação de Portaria</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>IDENTIMOB</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Identificação do Imobilizado</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> Edif.e Benfeitorias em Imóveis Próprios<br>2 -> Edif.e Benfeitorias em Imóveis de Terceiros<br>3 -> Instalações<br>4 -> Máquinas<br>5 -> Equipamentos<br>6 -> Veículos<br>99 -> Outros</td>
+  </tr>
+  <tr>
+<td>IDGRADE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Modelo de Grade</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>IMPETIQSEPWMS</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Imprime etiqueta para separação</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>P -> Sim (por produto)<br>S -> Sim (por unidade)</td>
+  </tr>
+  <tr>
+<td>INCPESOBRUTO</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Incremento de peso bruto</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>INCPESOLIQUIDO</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Incremento de peso líquido</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>INDESCALA</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Indicador de Escala Relevante</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Produzido em Escala NÃO Relevante<br>S -> Produzido em Escala Relevante<br>null -> Não se aplica</td>
+  </tr>
+  <tr>
+<td>INDESPPRODEPE</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Indicador Esp. Inc. PRODEPE/FUNCRESCE</td>
+<td class="centralizado"></td>
+<td></td>
+<td>01 -> Sem incentivo<br>02 -> Com incentivo</td>
+  </tr>
+  <tr>
+<td>INDTIPREFBCICMSST</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Indicador de Tipo de Referência da BC do ICMS ST</td>
+<td class="centralizado"></td>
+<td></td>
+<td>0 -> 0 - Base de cálculo referente ao preço tabelado ou preço máximo sugerido<br>1 -> 1 - Base cálculo – Margem de valor agregado<br>2 -> 2 - Base de cálculo referente à Lista Negativa<br>3 -> 3 - Base de cálculo referente à Lista Positiva<br>4 -> 4 - Base de cálculo referente à Lista Neutra</td>
+  </tr>
+  <tr>
+<td>INTEGRAFOX</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Integra com Sankhya Checkout</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>INTERVALO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Intervalo (dias)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>LARGURA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Largura</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>LASTRO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Lastro</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>LEADTIME</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Lead time de compra</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>LISCONTEST</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">4000</td>
+<td>Lista Controle de estoque</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>LOCALIZACAO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">15</td>
+<td>Localização</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>LOTECOMPRAS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Lote de Compra (dias úteis)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MANEJOINT</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">120</td>
+<td>Manejo integrado</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MARGLUCRO</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Margem de lucro</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MAXMULTECONECT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Máx. Multiplicador</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MEDAUX</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Medida auxiliar</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MODETIQSEPWMS</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Modelo de etiqueta para separação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MODOAPLIC</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">240</td>
+<td>Modo de aplicação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MOTISENCAOANVISA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">255</td>
+<td>Motivo Isenção Anvisa</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MOTIVOINCEXC</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Filtro para motivos SubOS</td>
+<td class="centralizado"></td>
+<td></td>
+<td>E -> Exceção (Não pode ser usado com)<br>I -> Restrição (Só pode ser usado com)<br>N -> Nenhum</td>
+  </tr>
+  <tr>
+<td>MULTIPVENDA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Multiplicador para venda</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MVAORIGINALADRCST</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>MVA Original para ADRC-ST (PR)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MVAORIGINALDRCST</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>MVA Original para DRCST</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>MVAPADRAO</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>MVA Padrão</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>M3</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Metros Cúbicos</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NATEFDCONTM410M810</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Cód. Natureza (PIS/COFINS M410/M810)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NATUREZAOPERDES</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Natureza da Operação de Declaração Eletrônica de Serviços</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NOMETAB</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">32</td>
+<td>Nome da tabela</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NOTIFCONF</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">500</td>
+<td>Notificação para conferência</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NPROCSUFRAMA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">12</td>
+<td>Número do Processo na Suframa</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NROPROCESSO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">30</td>
+<td>Nro do Processo Judicial/Adm (ISS)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NUMITEMREA</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Nro.Item REA/ICMS</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NURFE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Modelo de etiqueta</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>NUVERSAO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">19</td>
+<td>Versão</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>OBRACONSTCIVIL</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Obra de Construção Civil</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> 1 - Empreitada Total<br>2 -> 2 - Empreitada Parcial</td>
+  </tr>
+  <tr>
+<td>OBSETIQUETA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">120</td>
+<td>Observação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>OBTSTANTMEDENT</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Obtém ST Anterior pela média das entradas?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>OPEEXPFETHAB</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Resp. pelo Recolhimento em Operações de Exportação</td>
+<td class="centralizado"></td>
+<td></td>
+<td>D -> Destinatário<br>R -> Remetente</td>
+  </tr>
+  <tr>
+<td>OPEINTESTFETHAB</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Resp. pelo Recolhimento em Operações Interestaduais</td>
+<td class="centralizado"></td>
+<td></td>
+<td>D -> Destinatário<br>R -> Remetente</td>
+  </tr>
+  <tr>
+<td>OPEINTFETHAB</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Resp. pelo Recolhimento em Operações Internas</td>
+<td class="centralizado"></td>
+<td></td>
+<td>D -> Destinatário<br>R -> Remetente</td>
+  </tr>
+  <tr>
+<td>ORDEMMEDIDA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Ordem medida</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>ORIGPROD</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Origem do produto</td>
+<td class="centralizado"></td>
+<td>'0'</td>
+<td>0 -> 0-Nacional, exceto as indicadas nos códigos 3, 4, 5 e 8<br>1 -> 1-Estrangeira, importação direta, exceto a indicada no código 6<br>2 -> 2-Estrangeira, adquirida no mercado interno, exceto a indicada no código 7<br>3 -> 3-Nacional, mercadoria ou bem com conteúdo de importação superior a 40% e inferior ou igual a 70%<br>4 -> 4-Nacional, cuja produção tenha sido feita em conformidade com os processos produtivos básicos<br>5 -> 5-Nacional, mercadoria ou bem com conteúdo de importação inferior ou igual a 40%<br>6 -> 6-Estrangeira, importação direta, sem similar nacional, constante em lista da CAMEX<br>7 -> 7-Estrangeira, adquirida no mercado interno, sem similar nacional, constante em lista da CAMEX<br>8 -> 8-Nacional, mercadoria ou bem com Conteúdo de Importação superior a 70%</td>
+  </tr>
+  <tr>
+<td>PARTICIPAADRCST</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Considerar geração da ADRC-ST (PR)?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>PERCAUMENTCUSTO</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Aviso Var. Custo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCENTSEPPUL</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Percentual para separação pulmão(0-100)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCINDMISTURA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Percentual do Índice de Mistura</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCINSSESPECIAL</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% INSS Especial</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCIRF</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% IRF</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCMISTGLP</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Percentual de mistura GLP</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCMISTGNI</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Percentual de mistura de Gás Natural Importado</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCMISTGNN</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Percentual de mistura de Gás Natural Nacional</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCQUEBRATEC</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Quebra Técnica</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCREDBASEICMSEFET</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Perc. Red. Base Icms Efetivo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCTOLPESOMAIOR</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% de tolerância de peso a maior no recebimento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCTOLPESOMAIORSEP</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% de tolerância de peso a maior na separação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCTOLPESOMENOR</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% de tolerância de peso a menor no recebimento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PERCTOLPESOMENORSEP</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% de tolerância de peso a menor na separação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PRAZOVAL</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Prazo validade/tolerância</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PRINCATIVO</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Princípio ativo</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>PRODALIADRCST</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Produto alimentício conforme art. 119 do Anexo IX do RICMS/2017 PR?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>PRODINTERNO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Considerar na Integração Impostos</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Código de barras<br>S -> Código do produto</td>
+  </tr>
+  <tr>
+<td>PRODSUJFECOP</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Produto sujeito ao FECOP?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>QTDAGRUPAMENTOMTZ</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Qtd. multiplicador Compra</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>QTDEMB</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Quantidade de embalagens</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>QTDIDENTIF</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Qtd. identificadores</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>RECEITUARIO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Exige receituário agronômico</td>
+<td class="centralizado"></td>
+<td>'N'</td>
+<td></td>
+  </tr>
+  <tr>
+<td>REDBASEIRF</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>% Red. Base IRF</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>REGISTRARPESO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Registrar peso</td>
+<td class="centralizado"></td>
+<td></td>
+<td>A -> Pela balança<br>AM -> Balança/manual<br>M -> Manualmente<br>N -> Não Registrar</td>
+  </tr>
+  <tr>
+<td>RENDIMENTO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">50</td>
+<td>Rendimento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>RENDIMENTOHA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Dosagem/Ha Planejamento</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>SELECIONADO</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Seleção</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>SEQSCA</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Sub-Categoria</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>SEQSPR</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Sub-Classificação</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>SEQSTE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Sub-Terapêutica</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>SERFATURCON</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">3</td>
+<td>Série para faturamento em contratos</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>SERVDESPNTRIB</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Tratar serviço como despesa não tributável no JSON?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>SERVPRESTTER</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Serviço prestado por terceiro?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>SHELFLIFE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Shelf life</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>SHELFLIFEMIN</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">10</td>
+<td>Shelf life mín. em recebimentos</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>STATUSINCEXC</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Filtro para status SubOS</td>
+<td class="centralizado"></td>
+<td></td>
+<td>E -> Exceção (Não pode ser usado com)<br>I -> Restrição (Só pode ser usado com)<br>N -> Nenhum</td>
+  </tr>
+  <tr>
+<td>STATUSNCM</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>NCM Válido</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TAMANHOMEDIOPECA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Tamanho médio por peça (metros)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>TAMLOTE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Tamanho Lote</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>TAMSERIE</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Tamanho Série</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>TEMCREDPISCOFINSAQUI</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Tem Créd. PIS/COFINS sobre Aquisição?</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>TEMPMAXIMA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Temperatura Máxima em ºC</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>TEMPMINIMA</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Temperatura Mínima em ºC</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>TEMPOSERV</td> 
+<td class="centralizado">DATE</td>
+<td class="centralizado"></td>
+<td>Tempo Estimado<br>(Exemplo: 31/12/2021 23:59:59)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>TIPLANCNOTA</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Digitação na nota</td>
+<td class="centralizado"></td>
+<td>'A'</td>
+<td>A -> Quant. e Valor Unitário<br>Q -> Quantidade<br>T -> Valor Total<br>U -> Valor Unitário<br>V -> Quant. e Valor Total</td>
+  </tr>
+  <tr>
+<td>TIPOIDENTIF</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">50</td>
+<td>Tipo identificador</td>
+<td class="centralizado"></td>
+<td></td>
+<td>IMEI -> IMEI<br>SERIAL -> Número serial</td>
+  </tr>
+  <tr>
+<td>TIPOINSSESPECIAL</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Tipo de INSS Especial</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> INSS 15 anos<br>2 -> INSS 20 anos<br>3 -> INSS 25 anos</td>
+  </tr>
+  <tr>
+<td>TIPOITEMSPED</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Tipo do item p/ SPED</td>
+<td class="centralizado"></td>
+<td></td>
+<td>00 -> Mercadoria para revenda<br>01 -> Matéria-Prima<br>02 -> Embalagem<br>03 -> Produtos em Processo<br>04 -> Produto Acabado<br>05 -> Subproduto<br>06 -> Produto Intermediário<br>07 -> Material de Uso e Consumo<br>08 -> Ativo Imobilizado<br>09 -> Serviços<br>10 -> Outros Insumos<br>99 -> Outras<br>null -> Utilizar do "Usado como"</td>
+  </tr>
+  <tr>
+<td>TIPOSN</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Tipo de Partilha/Anexo</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> Anexo I - Comércio<br>2 -> Anexo II - Indústria<br>3 -> Anexo III - Rec. de locação de bens/móveis e prest. de serv. não relac. no § 5o-C do art. 18 da Lei<br>4 -> Anexo IV - Rec. decorrentes da prest. de serv. relacionados no § 5o-C do art. 18 da Lei<br>5 -> Serviços de Atividades Físicas, Computação, Adm. e Loc. de Imóveis de Terceiros, Outros<br>6 -> Serviços da Atividade Intelectual como Medicina, Consultorias, Engenharia, Outros<br>7 -> Anexo V - Rec. decorrentes da prest. de serv. relacionados no § 5o-I do art. 18 da Lei</td>
+  </tr>
+  <tr>
+<td>TIPSERNFE</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Tipo de série para NF-e</td>
+<td class="centralizado"></td>
+<td></td>
+<td>F -> Fabricante<br>P -> Padrão</td>
+  </tr>
+  <tr>
+<td>TIPSUBST</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Tipo de substituição</td>
+<td class="centralizado"></td>
+<td>'N'</td>
+<td>A -> Subst. na compra e na venda<br>C -> Revenda com subst. tributária (cálculo de Subst. na compra)<br>N -> Não tem<br>P -> Venda com subst. tributária (cálculo de Subst. na venda)</td>
+  </tr>
+  <tr>
+<td>TIPUTILCOM</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Tipo de Utilização</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> 1 - Telefonia<br>2 -> 2 - Comunicação de dados<br>3 -> 3 - TV por Assinatura<br>4 -> 4 - Provimento de acesso à Internet<br>5 -> 5 - Multimídia<br>6 -> 6 - Outros<br>7 -> 7 - Vários</td>
+  </tr>
+  <tr>
+<td>TITCONTEST</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">10</td>
+<td>Título Controle de estoque</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>TOPFATURCON</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>TOP para faturamento em contratos</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>TPCREDPRESIBSZFM</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Classificação para subapuração do IBS na ZFM</td>
+<td class="centralizado"></td>
+<td></td>
+<td>0 -> 0 - Sem Crédito Presumido<br>1 -> 1 - Bens de consumo final (55%)<br>2 -> 2 - Bens de capital (75%)<br>3 -> 3 - Bens intermediários (90,25%)<br>4 -> 4 - Bens de informática e outros definidos em legislação (100%)</td>
+  </tr>
+  <tr>
+<td>TPIRRFEXT</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Tributação IRRF - Exterior REINF</td>
+<td class="centralizado"></td>
+<td></td>
+<td>10 -> 10 - Retenção do IRRF - alíquota padrão<br>11 -> 11 - Retenção do IRRF - alíquota da tabela progressiva<br>12 -> 12 - Retenção do IRRF - alíquota diferenciada (países com tributação favorecida)<br>13 -> 13 - Retenção do IRRF - alíquota limitada conforme cláusula em convênio<br>30 -> 30 - Retenção do IRRF - outras hipóteses</td>
+  </tr>
+  <tr>
+<td>UNIDMINARMAZ</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Unid. Min. Armazenagem WMS</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>USACONTPESOVAR</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Produto controlado por peso variável</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>USALOTEDTFAB</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Utiliza data de Fabricação</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>USALOTEDTVAL</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">1</td>
+<td>Utiliza data de Validade</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>USASERIEFAB</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Exige Nro de Série do Fabricante</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>UTILIMOB</td> 
+<td class="centralizado">NUMBER</td>
+<td class="centralizado">5</td>
+<td>Utilização do Imobilizado</td>
+<td class="centralizado"></td>
+<td></td>
+<td>1 -> Produção de Bens Destinados a Venda<br>2 -> Prestação de Serviços<br>3 -> Locação a Terceiros<br>9 -> Outros</td>
+  </tr>
+  <tr>
+<td>UTILIZAENDFLUT</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Utiliza endereço flutuante</td>
+<td class="centralizado"></td>
+<td>'N'</td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>VENCOMPINDIV</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Aceitar venda fora do KIT</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>VISIVELAPPOS</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Apresentar no aplicativo de Ordem de Serviço</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+  <tr>
+<td>VLRCOMERC</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Valor de Comercialização - (R$)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>VLRPARCIMPEXT</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Valor da Parcela Importada do Exterior - (R$)</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>VLRPARTIDAGLP</td> 
+<td class="centralizado">FLOAT</td>
+<td class="centralizado">10,2</td>
+<td>Valor de Partida GLP</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>VOLDOSAGEM</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Unidade dosagem</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>VOLDOSAGEMPOR</td> 
+<td class="centralizado">VARCHAR2</td>
+<td class="centralizado">2</td>
+<td>Volume dosagem por</td>
+<td class="centralizado"></td>
+<td></td>
+<td></td>
+  </tr>
+  <tr>
+<td>WMSPRODRASTSERMED</td> 
+<td class="centralizado">CHAR</td>
+<td class="centralizado">1</td>
+<td>Produto rastreado por série e controle de medicamento</td>
+<td class="centralizado"></td>
+<td></td>
+<td>N -> Não<br>S -> Sim</td>
+  </tr>
+</table>
+  <div class="div002">
+    <h2>Exemplos de <span class="italico">templates</span> preenchidos</h2>
+    <p>A seguir estão apresentados três exemplos de <span class="italico">templates</span>     preenchidos, sendo eles de empresas, parceiros e produtos.</p>
+
+<p></p>
+<p></p>
+    <p class="p002"></p>
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de cidades</h3>
+<div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;NOMECID;UF;CODMUNFIS
+<br> 
+            12345;UBERLANDIA;47;147</p>
+
+</div>
+
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de bairros</h3>
+<div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;NOMEBAI
+<br>
+            2222;LIBERDADE</p>
+
+</div>
+
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de endereços</h3>
+<div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;NOMEEND;TIPO
+<br>
+            1234;alexandre martins;Rua</p>
+
+    </div>
+
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de empresas</h3>
+    <div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;CGC;ID_EXTERNO_CODBAI;ID_EXTERNO_CODCID;NOMEFANTASIA;RAZAOABREV;RAZAOSOCIAL;EMAIL;
+            TELEFONE;INSCESTAD;ID_EXTERNO_CODEND;NUMEND;CEP;SIMPLES;CODREGTRIB
+<br>
+            36;24753500000162;22;2;
+            Sankhya;Sankhya LTDA;Sankhya Gestão de Negócios LTDA;sankhya@sankhya.com.br;34999999999;44455566677;
+            31;121;38405000;N;3</p>
+
+    </div>
+
+
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de parceiros</h3>
+    <div class="scrollmenu">
+
+
+        <p class="p001">AD_IDEXTERNO;ID_EXTERNO_CODBAI;ID_EXTERNO_CODCID;ID_EXTERNO_CODEND;NOMEPARC;TIPPESSOA;
+            CEP;NUMEND;RAZAOSOCIAL;CGC_CPF;EMAIL;TELEFONE;IDENTINSCESTAD;ATIVO;FORNECEDOR;CLIENTE;OBSERVACOES;
+            CPL_ID_EXTERNO_CODBAIENTREGA;CPL_ID_EXTERNO_CODCIDENTREGA;CPL_ID_EXTERNO_CODENDENTREGA;CPL_CEPENTREGA;
+            CPL_NUMENTREGA
+            <br>
+            221292;24687;15555;23441;Matrix Presentes;J;38400000;1678;Matrix Presentes LTDA;40197471000156;
+            matrix@matrix.com.br;34999999999;00112233445;S;N;S;Importação teste;24687;15555;23441;38400000;1678</p>
+
+    </div>
+
+            
+    <h3>Exemplo de <span class="italico">template</span> com colunas essenciais de produtos</h3>
+    <div class="scrollmenu">
+
+        <p class="p001">AD_IDEXTERNO;ID_EXTERNO_CODGRUPOPROD;CODVOL;DESCRPROD;UNIDADE;USACODBARRASQTD;REFERENCIA;
+            TEMIPICOMPRA;TEMIPIVENDA;MARCA;REFFORN
+            <br>
+            19921222;7000000;UN;Batata Chips;M;N;912831028;20052000;N;N;Btt;9004502</p>
+
+    </div>
+
+ <br>     <h2>Maiores informações</h2>
+        <p>Para mais informações consulte o <span class="negrito-sublinhado">Manual do Sistema</span> na <span class="negrito-sublinhado">Central de Ajuda</span> e os links abaixo:</p>
+    		  <ul>
+    		    <li><a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/5874837664023-Importador-de-dados">Central de Ajuda do Importador de Dados</a></li>
+    		    <li><a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/360044597294-Dicion%C3%A1rio-de-Dados">Central de Ajuda do Dicionário de Dados</a></li>
+    		    <li><a href="https://ajuda.sankhya.com.br/hc/pt-br/articles/360044603894-DBExplorer">Central de Ajuda do DBExplorer</a></li>
+    		    <li><a href="https://www.youtube.com/watch?v=ZEJWGODXRAw">[Vídeo] Criação da coluna AD_IDEXTERNO</a></li>
+    		    <li><a href="https://docs.google.com/document/d/1CaMV_ALUeHxXker2xe90iV4EC8Ifgdk0-cjNUQoMw6s/edit?usp=sharing">Dúvidas frequentes</a></li>
+    		  </ul><img class="img-logo-sankhya" src="https://www.sankhya.com.br/wp-content/uploads/2021/02/logosankhya-1.png">  </div>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+# aplidigital-cutover-cargas
+
+Cargas do cutover TOTVS Protheus → Sankhya OM (Projeto Compasso, virada 01/01/2027).
+Repositório **separado do projeto do PRM**: aqui ficam só os templates de carga da Sankhya,
+o mapeamento de origem e os scripts de extração/transformação.
+
+## Estrutura
+
+| Pasta | Conteúdo |
+|---|---|
+| `templates-sankhya/` | Templates do Importador de Dados recebidos da Sankhya em 15/12/2026 (somente cabeçalhos, sem dados) |
+| `mapeamento/` | Matriz Templates Sankhya × origem no Protheus (`APLIDIGITAL_Matriz_Cargas_Sankhya_x_TOTVS.xlsx`) |
+| `extracao/` | Scripts de extração do TOTVS (SQL/API), por tabela de destino |
+| `saida/` | CSVs gerados para importação — **não versionados** (contêm dados de clientes) |
+
+## Regras dos templates (leia-me da Sankhya)
+
+- Preencher sempre o template **"Todas as colunas"**; o "Colunas obrigatórias" é só referência.
+- CSV separado por `;`.
+- `AD_IDEXTERNO` = chave do legado (TOTVS). Exige o campo e o índice criados em cada tabela no Sankhya.
+- Colunas `ID_EXTERNO_<campo>` apontam para o `AD_IDEXTERNO` de outra tabela. Para usar o código do
+  Sankhya, remover a coluna `ID_EXTERNO_<campo>` e incluir `<campo>` com o código Sankhya.
+- Parceiros podem usar o Busca CEP: cidade, bairro e endereço deixam de ser essenciais.
+
+## Ordem de carga
+
+1. TGFPAR (parceiros, delta)  2. TGFPRO (produtos, delta)  3. TCSCON → TCSPSC → TCSPRE (contratos)
+4. TGFEST (estoque)  5. TGFCUS (custos)  6. TGFFIN (títulos — **template ainda não recebido**)
+7. TGFMBC (saldo bancário de abertura)  8. TCBLAN (balancete de abertura)
+
+## Pendências
+
+- [ ] Template de títulos a receber/pagar (TGFFIN) — pedir à Sankhya
+- [ ] Acesso de leitura ao repositório da Red Rex com o mapeamento do TOTVS
+- [ ] Definir fonte dos contratos HaaS/SaaS (TOTVS ou planilhas de controle)

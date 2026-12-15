@@ -1,0 +1,7 @@
+# Dados reais de clientes, fornecedores e financeiros nunca entram no repositório
+saida/*
+!saida/.gitkeep
+*.env
+.env*
+credenciais*
+*.key
