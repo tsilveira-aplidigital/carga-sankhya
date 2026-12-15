@@ -35,4 +35,6 @@ o mapeamento de origem e os scripts de extração/transformação.
 - [ ] Quem executa as consultas: Red Rex (tem o dump de 27/10) ou TI Apli com novo backup
 - [ ] Posição de 31/12: novo backup do TOTVS Cloud ou relatórios exportados pelo Financeiro
 - [ ] Decidir: parcelas HaaS (TRM) futuras viram contrato, não título (evitar cobrança em dobro)
+- [ ] Reforma tributária: GRUPOIBSCBS/CODCLASTRIBNAC vazios nos 4.022 produtos de produção (ver mapeamento/Perfil_TGFPRO_Producao.xlsx)
+- [ ] Regra do sufixo -S no AD_IDEXTERNO de serviços e fonte do SKU completo no TOTVS
 - [ ] Documentar SE2, SA6, SE8, SB2, SB9, CT1, CQ1, CTT (gerador da Red Rex) e escrever os scripts

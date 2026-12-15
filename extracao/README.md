@@ -10,7 +10,8 @@ pasta `docs/totvs`, dicionário gerado do dump de 27/10/2026).
 | `01_parceiros.sql` | um parceiro por CNPJ, de SA1 + SA2 das duas empresas | TGFPAR | pronto para ensaio |
 | `02_titulos_receber_abertos.sql` | títulos com saldo, por categoria | TGFFIN | aguarda template da Sankhya |
 | `03_base_contratos_haas.sql` | contratos HaaS reconstruídos das parcelas TRM futuras | TCSCON / TCSPSC / TCSPRE | conferir com as planilhas |
-| `04_produtos.sql` | produtos ativos com nome científico e fabricante | TGFPRO (delta) | pronto para ensaio |
+| `04_produtos.sql` | produtos ativos no padrão da TGFPRO de produção | TGFPRO (delta) | revisado com a extração de produção; falta a fonte do SKU |
+| `defaults_tgfpro.csv` | 97 campos com valor único em produção | TGFPRO | copiar na carga |
 
 Ainda sem script (tabelas não documentadas pela Red Rex, mas presentes no dump):
 SE2 (pagar), SA6/SE8 (bancos), SB2/SB9 (estoque e custo), CT1/CQ1/CTT (contábil).
