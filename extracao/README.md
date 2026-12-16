@@ -11,6 +11,9 @@ pasta `docs/totvs`, dicionário gerado do dump de 27/10/2026).
 | `02_titulos_receber_abertos.sql` | títulos com saldo, por categoria | TGFFIN | aguarda template da Sankhya |
 | `03_base_contratos_haas.sql` | contratos HaaS reconstruídos das parcelas TRM futuras | TCSCON / TCSPSC / TCSPRE | conferir com as planilhas |
 | `04_produtos.sql` | produtos ativos no padrão da TGFPRO de produção | TGFPRO (delta) | revisado com a extração de produção; falta a fonte do SKU |
+| `05_titulos_pagar_abertos.sql` | títulos a pagar com saldo, por categoria (moeda, retenções, adiantamentos) | TGFFIN | campos padrão Protheus — conferir SE2 |
+| `06_bancos_saldos.sql` | contas bancárias e último saldo até o corte | TGFMBC | campos padrão Protheus — conferir SA6/SE8 |
+| `07_conferencia_financeiro.sql` | totais por empresa, tipo e aging (só agregados) | conferência | pronto |
 | `sankhya_producao.sql` | dicionário dos campos AD_ + extrações de produção do Sankhya | todas | rodar no DbExplorer |
 | `defaults_tgfpro.csv` | 97 campos com valor único em produção | TGFPRO | copiar na carga |
 

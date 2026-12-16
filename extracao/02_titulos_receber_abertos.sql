@@ -41,6 +41,13 @@ SELECT
     t.E1_VENCREA                                  AS DTVENC,
     t.E1_VALOR                                    AS VLRORIGINAL,
     t.E1_SALDO                                    AS VLRSALDO,           -- carregar o SALDO, não o valor original
+    t.E1_SDACRES                                  AS SALDO_ACRESCIMO,
+    t.E1_SDDECRE                                  AS SALDO_DECRESCIMO,
+    t.E1_SALDO + t.E1_SDACRES - t.E1_SDDECRE      AS VLRSALDO_LIQUIDO,   -- regra a validar com o Financeiro
+    RTRIM(t.E1_TITPAI)                            AS TITULO_PAI,         -- abatimentos (PIS/COF/CSL/IRF) apontam para o título pai
+    t.E1_MOEDA                                    AS MOEDA,
+    RTRIM(t.E1_SITUACA)                           AS SITUACAO_COBRANCA,  -- 0 carteira, 1 cobrança simples
+    RTRIM(t.E1_NUMBOR)                            AS BORDERO,
     RTRIM(t.E1_NATUREZ)                           AS NATUREZA_TOTVS,     -- de-para SED → CODNAT
     RTRIM(t.E1_PORTADO)                           AS BANCO,
     RTRIM(t.E1_AGEDEP)                            AS AGENCIA,

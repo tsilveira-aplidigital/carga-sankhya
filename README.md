@@ -11,6 +11,7 @@ o mapeamento de origem e os scripts de extração/transformação.
 | `templates-sankhya/` | Templates do Importador de Dados recebidos da Sankhya em 15/12/2026 (somente cabeçalhos, sem dados) |
 | `mapeamento/` | Matriz Templates Sankhya × origem no Protheus (`APLIDIGITAL_Matriz_Cargas_Sankhya_x_TOTVS.xlsx`) |
 | `extracao/` | Scripts de extração do TOTVS (SQL/API), por tabela de destino |
+| `docs/` | Plano do ensaio financeiro e planilha de conferência |
 | `saida/` | CSVs gerados para importação — **não versionados** (contêm dados de clientes) |
 
 ## Regras dos templates (leia-me da Sankhya)
