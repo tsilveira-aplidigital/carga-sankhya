@@ -12,6 +12,7 @@ o mapeamento de origem e os scripts de extração/transformação.
 | `mapeamento/` | Matriz Templates Sankhya × origem no Protheus (`APLIDIGITAL_Matriz_Cargas_Sankhya_x_TOTVS.xlsx`) |
 | `extracao/` | Scripts de extração do TOTVS (SQL/API), por tabela de destino |
 | `docs/` | Plano do ensaio financeiro e planilha de conferência |
+| `transformador/` | **Transformador TOTVS → Sankhya** (Python + DuckDB). Ver `transformador/README.md` |
 | `saida/` | CSVs gerados para importação — **não versionados** (contêm dados de clientes) |
 
 ## Regras dos templates (leia-me da Sankhya)
@@ -28,6 +29,13 @@ o mapeamento de origem e os scripts de extração/transformação.
 1. TGFPAR (parceiros, delta)  2. TGFPRO (produtos, delta)  3. TCSCON → TCSPSC → TCSPRE (contratos)
 4. TGFEST (estoque)  5. TGFCUS (custos)  6. TGFFIN (títulos — **template ainda não recebido**)
 7. TGFMBC (saldo bancário de abertura)  8. TCBLAN (balancete de abertura)
+
+## Como rodar o transformador (Windows)
+
+1. `instalar.bat` (uma vez)
+2. `rodar.bat <pasta DSF> <pasta saída> <data de corte AAAA-MM-DD> [pasta exportações Sankhya]`
+
+Detalhes em `transformador/README.md`.
 
 ## Pendências
 

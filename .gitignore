@@ -5,3 +5,9 @@ saida/*
 .env*
 credenciais*
 *.key
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+tests/dados_ficticios/

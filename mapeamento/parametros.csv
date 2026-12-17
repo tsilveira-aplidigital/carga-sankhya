@@ -1,0 +1,5 @@
+CHAVE;VALOR;DESCRICAO
+SEPARADOR_DECIMAL;,;Separador decimal dos valores nos arquivos de carga. Confirmar com a Sankhya no ensaio.
+TGFMBC_CODLANC;;Código do lançamento de saldo inicial na movimentação bancária. Pedir à Sankhya.
+TGFMBC_CODTIPOPER;;TOP do lançamento de saldo inicial. Pedir à Sankhya.
+TGFMBC_ORIGMOV;;Origem do movimento bancário (ex.: A = avulso). Pedir à Sankhya.
