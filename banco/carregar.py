@@ -108,8 +108,9 @@ def carregar_arquivo(conn, caminho: Path, tabela, emp, data_ext):
 
 
 def aplicar_depara(conn):
-    """Recria as visões de de-para e recarrega as sugestões."""
+    """Cria as tabelas dos templates (schema carga), recria as visões de de-para e recarrega as sugestões."""
     from banco.sugestoes import recarregar
+    conn.execute((RAIZ / "templates.sql").read_text(encoding="utf-8"))
     conn.execute((RAIZ / "depara.sql").read_text(encoding="utf-8"))
     recarregar(conn)
     conn.commit()
