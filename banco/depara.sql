@@ -1,14 +1,35 @@
--- De-paras: o que a carga precisa (visões sobre o bruto) e onde ficam as decisões (tabelas).
--- Idempotente. Roda ao final de cada carregar.bat. Usa sempre a extração mais recente.
+-- De-paras: o que a carga precisa (visões sobre o bruto), as sugestões e as decisões.
+-- Idempotente. Roda ao final de cada carga (TOTVS ou Sankhya). Usa sempre a extração mais recente.
 
 CREATE OR REPLACE FUNCTION depara.num(t text) RETURNS numeric
 LANGUAGE sql IMMUTABLE AS $$ SELECT nullif(replace(t, ',', '.'), '')::numeric $$;
+CREATE OR REPLACE FUNCTION depara.digitos(t text) RETURNS text
+LANGUAGE sql IMMUTABLE AS $$  -- só os dígitos; vazio ou só zeros vira nulo
+    SELECT CASE WHEN regexp_replace(coalesce(t, ''), '\D', '', 'g') ~ '^0*$' THEN NULL
+                ELSE regexp_replace(t, '\D', '', 'g') END $$;
 
--- Tabelas de decisão (preenchidas pelo negócio; nunca são apagadas pela carga)
-CREATE TABLE IF NOT EXISTS depara.natureza (
-    emp char(2) NOT NULL, codigo_totvs text NOT NULL,
-    codnat_sankhya bigint, observacao text, responsavel text, atualizado_em timestamptz DEFAULT now(),
-    PRIMARY KEY (emp, codigo_totvs));
+-- Tabelas do Sankhya ainda não exportadas existem vazias, para as visões funcionarem
+CREATE SCHEMA IF NOT EXISTS sankhya;
+CREATE TABLE IF NOT EXISTS sankhya.tsiemp (codemp text, nomefantasia text, razaosocial text, cgc text);
+CREATE TABLE IF NOT EXISTS sankhya.tgfnat (codnat text, descrnat text, analitica text, ativa text, codnatpai text);
+CREATE TABLE IF NOT EXISTS sankhya.tgftit (codtiptit text, descrtiptit text, ativo text);
+CREATE TABLE IF NOT EXISTS sankhya.tsicus (codcencus text, descrcencus text, ativo text, analitico text);
+CREATE TABLE IF NOT EXISTS sankhya.tsicta (codctabcoint text, descricao text, codbco text, codage text, codctabco text, codemp text);
+CREATE TABLE IF NOT EXISTS sankhya.tgfpar (codparc text, nomeparc text, razaosocial text, cgc_cpf text,
+                                           tippessoa text, cliente text, fornecedor text, ativo text, ad_idexterno text);
+
+-- Sugestões (vêm de mapeamento/de-para/*_sugestao.csv, recarregadas a cada carga)
+CREATE TABLE IF NOT EXISTS depara.natureza_sugestao (
+    emp char(2), carteira text, codigo_totvs text, codnat_sugerido text, confianca text, motivo text);
+CREATE TABLE IF NOT EXISTS depara.tipo_titulo_sugestao (
+    carteira text, tipo_totvs text, codtiptit_sugerido text, tratamento_sugerido text, confianca text, motivo text);
+
+-- Decisões do negócio (nunca são apagadas pela carga)
+DROP TABLE IF EXISTS depara.natureza CASCADE;  -- versão anterior, sem carteira e ainda vazia
+CREATE TABLE IF NOT EXISTS depara.natureza_decisao (
+    emp char(2) NOT NULL, carteira text NOT NULL CHECK (carteira IN ('CR','CP')), codigo_totvs text NOT NULL,
+    codnat_sankhya text, observacao text, responsavel text, atualizado_em timestamptz DEFAULT now(),
+    PRIMARY KEY (emp, carteira, codigo_totvs));
 CREATE TABLE IF NOT EXISTS depara.conta_bancaria (
     emp char(2) NOT NULL, banco text NOT NULL, agencia text NOT NULL, conta text NOT NULL,
     codctabcoint bigint, observacao text, responsavel text, atualizado_em timestamptz DEFAULT now(),
@@ -29,59 +50,106 @@ CREATE OR REPLACE VIEW depara.v_pagar_aberto AS
 SELECT e.* FROM bruto.se2 e JOIN depara.v_ultima_extracao u USING (data_extracao)
 WHERE depara.num(e.e2_saldo) > 0;
 
--- Naturezas: todas do cadastro, com o volume em aberto que depende de cada uma
-CREATE OR REPLACE VIEW depara.v_naturezas AS
+-- Empresas: TOTVS (empresa + filial) x Sankhya (CODEMP), pelo CNPJ quando houver
+CREATE OR REPLACE VIEW depara.v_empresas AS
+SELECT x.emp, x.filial, x.descricao, e.codemp, e.nomefantasia, e.cgc
+FROM (VALUES ('01','01','Aplidigital - matriz SP','05552901000100'),
+             ('01','02','Aplidigital - filial SC','05552901000290'),
+             ('02','01','Content','03994067000187')) x(emp, filial, descricao, cnpj)
+LEFT JOIN sankhya.tsiemp e ON depara.digitos(e.cgc) = x.cnpj;
+
+-- Naturezas usadas nos títulos em aberto, por empresa e carteira, com sugestão e decisão
+DROP VIEW IF EXISTS depara.v_naturezas;
+CREATE VIEW depara.v_naturezas AS
 WITH uso AS (
-    SELECT emp, e1_naturez AS cod, count(*) qtd_cr, sum(depara.num(e1_saldo)) saldo_cr, 0 qtd_cp, 0::numeric saldo_cp
-      FROM depara.v_receber_aberto GROUP BY 1, 2
+    SELECT emp, 'CR'::text carteira, e1_naturez cod, count(*) qtd, sum(depara.num(e1_saldo)) saldo
+      FROM depara.v_receber_aberto GROUP BY 1, 2, 3
     UNION ALL
-    SELECT emp, e2_naturez, 0, 0, count(*), sum(depara.num(e2_saldo))
-      FROM depara.v_pagar_aberto GROUP BY 1, 2),
-u AS (SELECT emp, cod, sum(qtd_cr) qtd_cr, sum(saldo_cr) saldo_cr, sum(qtd_cp) qtd_cp, sum(saldo_cp) saldo_cp
-        FROM uso GROUP BY 1, 2)
-SELECT coalesce(n.emp, u.emp) emp, coalesce(n.ed_codigo, u.cod) codigo_totvs, n.ed_descric descricao,
-       n.ed_cond condicao, n.ed_pai natureza_pai, (n.ed_msblql = '1') bloqueada,
-       (n.ed_codigo IS NULL) fora_do_cadastro,
-       coalesce(u.qtd_cr, 0) qtd_cr, coalesce(u.saldo_cr, 0) saldo_cr,
-       coalesce(u.qtd_cp, 0) qtd_cp, coalesce(u.saldo_cp, 0) saldo_cp,
-       (u.cod IS NOT NULL) usada_em_aberto,
-       d.codnat_sankhya, d.observacao
-FROM (SELECT s.* FROM bruto.sed s JOIN (SELECT max(data_extracao) data_extracao FROM bruto.sed) m USING (data_extracao)) n
-FULL JOIN u ON u.emp = n.emp AND u.cod = n.ed_codigo
-LEFT JOIN depara.natureza d ON d.emp = coalesce(n.emp, u.emp) AND d.codigo_totvs = coalesce(n.ed_codigo, u.cod);
+    SELECT emp, 'CP', e2_naturez, count(*), sum(depara.num(e2_saldo)) FROM depara.v_pagar_aberto GROUP BY 1, 2, 3),
+sed AS (  -- o cadastro da Content repete a natureza por filial: fica uma linha por código
+    SELECT DISTINCT ON (s.emp, s.ed_codigo) s.emp, s.ed_codigo, s.ed_descric, s.ed_cond, (s.ed_msblql = '1') bloqueada
+    FROM bruto.sed s JOIN (SELECT max(data_extracao) d FROM bruto.sed) m ON s.data_extracao = m.d
+    ORDER BY s.emp, s.ed_codigo, (s.ed_msblql = '1'), s.ed_filial)
+SELECT u.emp, u.carteira, u.cod codigo_totvs, s.ed_descric descricao_totvs, s.bloqueada,
+       (s.ed_codigo IS NULL) fora_do_cadastro, u.qtd, u.saldo,
+       g.codnat_sugerido, ns.descrnat descricao_sugerida, g.confianca, g.motivo,
+       d.codnat_sankhya codnat_decidido, nd.descrnat descricao_decidida, d.observacao, d.responsavel
+FROM uso u
+LEFT JOIN sed s ON s.emp = u.emp AND s.ed_codigo = u.cod
+LEFT JOIN depara.natureza_sugestao g ON g.emp = u.emp AND g.carteira = u.carteira AND coalesce(g.codigo_totvs, '') = u.cod
+LEFT JOIN sankhya.tgfnat ns ON ns.codnat = g.codnat_sugerido
+LEFT JOIN depara.natureza_decisao d ON d.emp = u.emp AND d.carteira = u.carteira AND d.codigo_totvs = u.cod
+LEFT JOIN sankhya.tgfnat nd ON nd.codnat = d.codnat_sankhya;
 
--- Tipos de título usados nos títulos em aberto, com o tratamento padrão sugerido
-CREATE OR REPLACE VIEW depara.v_tipos_titulo AS
+-- Tipos de título usados nos títulos em aberto, com sugestão e decisão
+DROP VIEW IF EXISTS depara.v_tipos_titulo;
+CREATE VIEW depara.v_tipos_titulo AS
 WITH t AS (
-    SELECT 'CR' carteira, e1_tipo tipo, emp, count(*) qtd, sum(depara.num(e1_saldo)) saldo FROM depara.v_receber_aberto GROUP BY 1, 2, 3
+    SELECT 'CR'::text carteira, e1_tipo tipo, emp, count(*) qtd, sum(depara.num(e1_saldo)) saldo FROM depara.v_receber_aberto GROUP BY 1, 2, 3
     UNION ALL
-    SELECT 'CP', e2_tipo, emp, count(*), sum(depara.num(e2_saldo)) FROM depara.v_pagar_aberto GROUP BY 1, 2, 3)
-SELECT t.carteira, t.tipo tipo_totvs,
-       CASE t.tipo WHEN 'NF' THEN 'Nota fiscal' WHEN 'FT' THEN 'Fatura' WHEN 'BOL' THEN 'Boleto'
-            WHEN 'RA' THEN 'Recebimento antecipado' WHEN 'PA' THEN 'Pagamento antecipado'
-            WHEN 'PR' THEN 'Provisório' WHEN 'TX' THEN 'Taxa / imposto' WHEN 'TXA' THEN 'Taxa / imposto (aglutinado)'
-            WHEN 'ISS' THEN 'ISS' WHEN 'NDF' THEN 'Nota de débito do fornecedor' WHEN 'INV' THEN 'Invoice (importação)'
-            WHEN 'CC' THEN 'Cartão de crédito' WHEN 'RC' THEN 'Recibo' END descricao_padrao,
-       CASE WHEN t.tipo IN ('RA','PA','NDF') THEN 'Adiantamento/crédito: conferir com o Financeiro antes de carregar'
-            WHEN t.tipo = 'PR' THEN 'Provisório: decidir se entra na carga'
-            WHEN t.tipo IN ('TX','TXA','ISS') THEN 'Imposto: confirmar se o Sankhya vai gerar de novo'
-            ELSE 'Carregar' END tratamento_sugerido,
-       sum(t.qtd) FILTER (WHERE t.emp = '01') qtd_aplidigital, sum(t.saldo) FILTER (WHERE t.emp = '01') saldo_aplidigital,
-       sum(t.qtd) FILTER (WHERE t.emp = '02') qtd_content,     sum(t.saldo) FILTER (WHERE t.emp = '02') saldo_content,
-       d.codtiptit_sankhya, d.tratamento tratamento_decidido
-FROM t LEFT JOIN depara.tipo_titulo d ON d.carteira = t.carteira AND d.tipo_totvs = t.tipo
-GROUP BY t.carteira, t.tipo, d.codtiptit_sankhya, d.tratamento;
+    SELECT 'CP', e2_tipo, emp, count(*), sum(depara.num(e2_saldo)) FROM depara.v_pagar_aberto GROUP BY 1, 2, 3),
+a AS (SELECT carteira, tipo,
+             sum(qtd) FILTER (WHERE emp = '01') qtd_aplidigital, sum(saldo) FILTER (WHERE emp = '01') saldo_aplidigital,
+             sum(qtd) FILTER (WHERE emp = '02') qtd_content,     sum(saldo) FILTER (WHERE emp = '02') saldo_content
+      FROM t GROUP BY 1, 2)
+SELECT a.carteira, a.tipo tipo_totvs, a.qtd_aplidigital, a.saldo_aplidigital, a.qtd_content, a.saldo_content,
+       g.codtiptit_sugerido, ts.descrtiptit descricao_sugerida, g.tratamento_sugerido, g.confianca, g.motivo,
+       d.codtiptit_sankhya codtiptit_decidido, d.tratamento tratamento_decidido, d.observacao
+FROM a
+LEFT JOIN depara.tipo_titulo_sugestao g ON g.carteira = a.carteira AND g.tipo_totvs = a.tipo
+LEFT JOIN sankhya.tgftit ts ON ts.codtiptit = g.codtiptit_sugerido
+LEFT JOIN depara.tipo_titulo d ON d.carteira = a.carteira AND d.tipo_totvs = a.tipo;
 
--- Contas bancárias do cadastro, com saldo e uso como portador nos títulos a receber em aberto
-CREATE OR REPLACE VIEW depara.v_contas_bancarias AS
+-- Contas bancárias do TOTVS x contas do Sankhya (banco + agência + conta, sem zeros à esquerda)
+DROP VIEW IF EXISTS depara.v_contas_bancarias;
+CREATE VIEW depara.v_contas_bancarias AS
 WITH port AS (
     SELECT emp, e1_portado b, e1_agedep a, e1_conta c, count(*) qtd, sum(depara.num(e1_saldo)) saldo
-    FROM depara.v_receber_aberto WHERE e1_portado <> '' GROUP BY 1, 2, 3, 4)
+    FROM depara.v_receber_aberto WHERE e1_portado <> '' GROUP BY 1, 2, 3, 4),
+cta AS (
+    SELECT c.*, ltrim(depara.digitos(c.codbco), '0') kb, ltrim(depara.digitos(c.codage), '0') ka,
+           ltrim(depara.digitos(c.codctabco), '0') kc
+    FROM sankhya.tsicta c)
 SELECT b.emp, b.a6_cod banco, b.a6_agencia agencia, b.a6_numcon conta, b.a6_nome nome,
-       depara.num(b.a6_salatu) saldo_atual,
+       depara.num(b.a6_salatu) saldo_cadastro_totvs,
        NOT (b.a6_blocked = '1' OR b.a6_nome ILIKE '%NAO USAR%' OR b.a6_nome ILIKE 'INATIVO%') ativa,
        coalesce(p.qtd, 0) qtd_titulos_cr, coalesce(p.saldo, 0) saldo_titulos_cr,
-       d.codctabcoint, d.observacao
+       (SELECT string_agg(c.codctabcoint || ' ' || coalesce(c.descricao, ''), ' | ') FROM cta c
+         WHERE c.kb = ltrim(depara.digitos(b.a6_cod), '0') AND c.ka = ltrim(depara.digitos(b.a6_agencia), '0')
+           AND (c.kc = ltrim(depara.digitos(b.a6_numcon), '0')
+                OR left(c.kc, -1) = ltrim(depara.digitos(b.a6_numcon), '0'))) contas_sankhya_encontradas,
+       d.codctabcoint codctabcoint_decidido, d.observacao
 FROM (SELECT s.* FROM bruto.sa6 s JOIN (SELECT max(data_extracao) data_extracao FROM bruto.sa6) m USING (data_extracao)) b
 LEFT JOIN port p ON p.emp = b.emp AND p.b = b.a6_cod AND p.a = b.a6_agencia AND p.c = b.a6_numcon
 LEFT JOIN depara.conta_bancaria d ON d.emp = b.emp AND d.banco = b.a6_cod AND d.agencia = b.a6_agencia AND d.conta = b.a6_numcon;
+
+-- Parceiros com título em aberto x parceiros do Sankhya, pelo CNPJ/CPF
+DROP VIEW IF EXISTS depara.v_parceiros;
+CREATE VIEW depara.v_parceiros AS
+WITH tit AS (
+    SELECT emp, 'Cliente'::text papel, e1_cliente cod, e1_loja loja, count(*) qtd, sum(depara.num(e1_saldo)) saldo
+      FROM depara.v_receber_aberto GROUP BY 1, 2, 3, 4
+    UNION ALL
+    SELECT emp, 'Fornecedor', e2_fornece, e2_loja, count(*), sum(depara.num(e2_saldo))
+      FROM depara.v_pagar_aberto GROUP BY 1, 2, 3, 4),
+cad AS (
+    SELECT emp, 'Cliente'::text papel, a1_cod cod, a1_loja loja, a1_nome nome, a1_cgc cgc, a1_est uf FROM bruto.sa1
+     WHERE data_extracao = (SELECT max(data_extracao) FROM bruto.sa1)
+    UNION ALL
+    SELECT emp, 'Fornecedor', a2_cod, a2_loja, a2_nome, a2_cgc, a2_est FROM bruto.sa2
+     WHERE data_extracao = (SELECT max(data_extracao) FROM bruto.sa2)),
+par AS (SELECT depara.digitos(cgc_cpf) doc, count(*) n, min(codparc::bigint) codparc, min(nomeparc) nomeparc
+        FROM sankhya.tgfpar WHERE depara.digitos(cgc_cpf) IS NOT NULL GROUP BY 1)
+SELECT t.emp, t.papel, t.cod, t.loja, coalesce(c.nome, o.nome) nome, coalesce(c.cgc, o.cgc) cgc,
+       coalesce(c.uf, o.uf) uf, (c.cod IS NULL AND o.cod IS NOT NULL) cadastro_na_outra_empresa, t.qtd, t.saldo,
+       p.codparc codparc_sankhya, p.nomeparc nome_sankhya,
+       CASE WHEN coalesce(c.cod, o.cod) IS NULL THEN 'Sem cadastro no TOTVS'
+            WHEN coalesce(c.uf, o.uf) = 'EX' THEN CASE WHEN p.codparc IS NULL THEN 'Estrangeiro: procurar pelo nome' ELSE 'Encontrado' END
+            WHEN depara.digitos(coalesce(c.cgc, o.cgc)) IS NULL THEN 'Sem CNPJ/CPF no TOTVS'
+            WHEN p.codparc IS NULL THEN 'Não existe no Sankhya: entra na carga de parceiros'
+            WHEN p.n > 1 THEN 'CNPJ repetido no Sankhya: escolher'
+            ELSE 'Encontrado' END situacao
+FROM tit t
+LEFT JOIN cad c ON c.emp = t.emp AND c.papel = t.papel AND c.cod = t.cod AND c.loja = t.loja
+LEFT JOIN cad o ON o.emp <> t.emp AND o.papel = t.papel AND o.cod = t.cod AND o.loja = t.loja  -- a Content usa clientes do cadastro da Aplidigital
+LEFT JOIN par p ON p.doc = depara.digitos(coalesce(c.cgc, o.cgc));

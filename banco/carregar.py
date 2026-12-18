@@ -107,6 +107,14 @@ def carregar_arquivo(conn, caminho: Path, tabela, emp, data_ext):
     return n, len(colunas), f.removidos
 
 
+def aplicar_depara(conn):
+    """Recria as visões de de-para e recarrega as sugestões."""
+    from banco.sugestoes import recarregar
+    conn.execute((RAIZ / "depara.sql").read_text(encoding="utf-8"))
+    recarregar(conn)
+    conn.commit()
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("pasta")
@@ -141,8 +149,7 @@ def main():
             conn.commit()
             obs = f"  ({nul} NUL removidos)" if nul else ""
             print(f"{p.name[:48]:48} {tab:7} {emp:3} {n:>8,} {c:>7}{obs}".replace(",", "."))
-        conn.execute((RAIZ / "depara.sql").read_text(encoding="utf-8"))
-        conn.commit()
+        aplicar_depara(conn)
     if ignorados:
         print("\nIgnorados (nome fora do padrão):", ", ".join(ignorados))
     print("\nCarga concluída.")

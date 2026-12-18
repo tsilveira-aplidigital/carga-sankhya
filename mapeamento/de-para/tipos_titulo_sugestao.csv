@@ -1,0 +1,15 @@
+carteira;tipo_totvs;codtiptit_sugerido;tratamento_sugerido;confianca;motivo
+CR;NF;4;Carregar;Média;No Sankhya o tipo de título é a forma de cobrança, títulos a receber com portador bancário = boleto
+CR;FT;4;Carregar;Média;Fatura cobrada por boleto
+CR;BOL;4;Carregar;Alta;Boleto
+CR;RA;7;Conferir com o Financeiro;Alta;Recebimento antecipado = crédito do cliente
+CP;NF;81;Carregar;Alta;Existe o tipo *NF (81) criado para o Contas a Pagar
+CP;NDF;80;Conferir com o Financeiro;Alta;Existe o tipo *NDF (80)
+CP;RC;82;Carregar;Alta;Existe o tipo *RECIBO (82)
+CP;PA;8;Conferir com o Financeiro;Alta;Pagamento antecipado = crédito com fornecedor
+CP;INV;10;Carregar;Média;Invoice de importação: pagamento por câmbio/TED
+CP;CC;102;Carregar;Baixa;Cartão de crédito: confirmar
+CP;PR;6;Decidir se entra;Média;Os provisórios são parcelas de EMPRÉSTIMO (natureza EMPRESTIMO), débito automático no banco credor
+CP;TX;13;Confirmar se o Sankhya gera de novo;Média;Imposto pago por DARF com código de barras
+CP;TXA;13;Confirmar se o Sankhya gera de novo;Média;Imposto aglutinado pago por DARF
+CP;ISS;257;Confirmar se o Sankhya gera de novo;Média;Existe o tipo *PAGTO ISS - TOMADOS (257)

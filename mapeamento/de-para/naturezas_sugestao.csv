@@ -1,0 +1,85 @@
+emp;carteira;codigo_totvs;codnat_sugerido;confianca;motivo
+01;CR;RECEBIMENT;9910100;Média;Natureza genérica do TOTVS, sem linha de receita. Sugestão: natureza de implantação de saldo (grupo IMPLANTACAO LEGADO), alternativa é abrir por linha de receita (1010100 a 1010700)
+01;CR;CONTRATOS;1010700;Alta;Contrato de locação = HaaS (RECEITA HAAS)
+01;CR;212202;1010200;Alta;Serviços prestados no Contas a Receber = receita de prestação de serviços
+01;CP;111104;3031200;Média;Serviços prestados por terceiros
+01;CP;212202;3031200;Alta;Serviços prestados no Contas a Pagar = serviços de terceiros
+01;CP;212203;4010900;Alta;Comissão = comissionamento PJ
+01;CP;212204;4010900;Alta;Comissão = comissionamento PJ
+01;CP;212314;3013100;Média;Estagiário: não há natureza própria, outras despesas de pessoal
+01;CP;212316;3023700;Alta;Frete
+01;CP;212322;3020200;Alta;Limpeza e conservação
+01;CP;212327;3010700;Alta;Vale-transporte
+01;CP;212328;3011700;Média;Vale-refeição: confirmar se CLT (3011700) ou PJ (3011800)
+01;CP;212330;3023800;Alta;Seguros
+01;CP;212335;3021000;Alta;Confraternização
+01;CP;212416;3021300;Média;Manutenção de veículo (cartão Amex)
+01;CP;213102;3060300;Média;Juros passivos: encargos financeiros (ou 3060700 se for de empréstimo)
+01;CP;213106;3030900;Alta;Consultoria
+01;CP;214100;5020300;Média;IRRF sobre royalties remetidos ao exterior (IRRF CAMBIO)
+01;CP;214106;5030200;Média;IRRF retido: confirmar se vai por código de receita (8045 / 0588)
+01;CP;214118;5010200;Alta;IRPJ a recolher
+01;CP;214119;5010100;Alta;CSLL a recolher
+01;CP;214121;1031000;Média;IPI
+01;CP;214136;3031400;Média;Informática = despesa com software
+01;CP;214139;4031300;Média;Marketing genérico = outras despesas de marketing
+01;CP;214141;3020300;Alta;Manutenção predial
+01;CP;214142;3011100;Alta;Medicina ocupacional = exames médicos / PCMSO
+01;CP;214145;1030200;Média;PIS: confirmar regime (não cumulativo 1030200 ou cumulativo 1030100)
+01;CP;214146;1030400;Média;COFINS: confirmar regime (não cumulativo 1030400 ou cumulativo 1030300)
+01;CP;214147;5030400;Média;CSLL a recolher em títulos pequenos e recorrentes = retenção (CSRF), se for CSLL sobre o lucro, 5010100
+01;CP;214148;8020200;Média;WatchGuard (fabricante internacional, hardware) = CMV internacional, se for licença, 8010200
+01;CP;214149;8010200;Média;Imperva (fabricante internacional, software) = custo de licença internacional
+01;CP;214160;8010200;Média;Websense / Forcepoint (fabricante internacional, software)
+01;CP;214173;8010200;Média;GTC Trade Corp (fornecedor internacional)
+01;CP;214182;8010200;Média;Fortra LLC (fabricante internacional, software)
+01;CP;214185;8010100;Média;Trend Micro do Brasil (fabricante nacional, software)
+01;CP;214186;5030100;Média;INSS e IRRF juntos: separar se possível, sugestão INSS retido
+01;CP;214187;8010200;Média;Archer Technologies LLC (fabricante internacional)
+01;CP;214188;8010200;Média;Lumu Technologies (fabricante internacional)
+01;CP;214189;8010200;Média;BeyondTrust (fabricante internacional)
+01;CP;214190;8010200;Média;FireMon LLC (fabricante internacional)
+01;CP;214191;3032200;Alta;ERP = software de gestão
+01;CP;214194;8020100;Média;Thales DIS Brasil (fabricante nacional, hardware) = CMV nacional, se for licença, 8010100
+01;CP;214198;8010200;Média;Skyhigh Security (fabricante internacional, software)
+01;CP;214280;6050700;Baixa;Bem do ativo: confirmar o tipo de bem (6050100 a 6051000)
+01;CP;215048;6050400;Média;Marcenaria = reformas e melhorias de estrutura
+01;CP;258039;6050400;Média;Revestimentos = reformas e melhorias de estrutura
+01;CP;311101;9010200;Média;Adiantamento a despachante = adiantamento a fornecedores
+01;CP;311103;9010200;Alta;Adiantamento a fornecedores
+01;CP;320581;6050400;Média;Obras = reformas e melhorias de estrutura
+01;CP;CARTAO;9021800;Alta;Cartão corporativo = cartão de crédito
+01;CP;EMPRESTIMO;POR BANCO;Alta;Empréstimo: natureza EMPRÉSTIMO <banco> (9020200 a 9021600) conforme o banco credor de cada título
+01;CP;ISS;5030300;Média;ISS retido (se for ISS próprio sobre receita, 1030500)
+02;CR;RECEBIMENT;9910100;Média;Natureza genérica do TOTVS, sem linha de receita. Sugestão: natureza de implantação de saldo, alternativa é abrir por linha de receita
+02;CR;CONTRATOS;1010700;Alta;Contrato de locação = HaaS (RECEITA HAAS)
+02;CR;212202;1010200;Alta;Serviços prestados no Contas a Receber = receita de prestação de serviços
+02;CP;111202;3032400;Baixa;Outras receitas operacionais usada no Contas a Pagar: conferir o título
+02;CP;212202;3031200;Alta;Serviços prestados por PJ = serviços de terceiros
+02;CP;212203;4010900;Alta;Comissão = comissionamento PJ
+02;CP;212204;4010900;Alta;Comissão = comissionamento PJ
+02;CP;212205;3031200;Alta;Serviços prestados por PJ = serviços de terceiros
+02;CP;212210;3031200;Média;Assistência administrativa = serviços de terceiros
+02;CP;212301;3021600;Média;Aluguel: confirmar se PJ (3021600) ou PF (3021500)
+02;CP;212303;3032600;Alta;Assessoria contábil
+02;CP;212304;3011600;Média;Assistência médica: confirmar se CLT (3011600) ou PJ (3010800)
+02;CP;212307;3020100;Alta;Condomínio
+02;CP;212308;3030700;Alta;Assistência jurídica = honorários advocatícios
+02;CP;212313;3030100;Alta;Energia elétrica
+02;CP;212316;3023700;Alta;Frete
+02;CP;212325;5020200;Alta;Taxa
+02;CP;212327;3010700;Alta;Vale-transporte
+02;CP;212328;3011700;Média;Vale-refeição: confirmar se CLT (3011700) ou PJ (3011800)
+02;CP;214106;5030200;Média;IRRF retido: confirmar se vai por código de receita (8045 / 0588)
+02;CP;214132;3010300;Alta;FGTS
+02;CP;214142;3011100;Alta;Medicina ocupacional = exames médicos / PCMSO
+02;CP;214145;1030100;Média;PIS: confirmar regime (cumulativo 1030100 ou não cumulativo 1030200)
+02;CP;214146;1030300;Média;COFINS: confirmar regime (cumulativo 1030300 ou não cumulativo 1030400)
+02;CP;214147;5030400;Média;CSLL em títulos pequenos e recorrentes = retenção (CSRF), se for CSLL sobre o lucro, 5010100
+02;CP;214157;3021100;Alta;Doação
+02;CP;311103;9010200;Alta;Adiantamento a fornecedores
+02;CP;311160;8010200;Média;Archer Technologies LLC (fabricante internacional)
+02;CP;CARTAO;9021800;Alta;Cartão corporativo = cartão de crédito
+02;CP;EMPRESTIMO;POR BANCO;Alta;Empréstimo: natureza EMPRÉSTIMO <banco> (9020200 a 9021600) conforme o banco credor de cada título
+02;CP;ISS;5030300;Média;ISS retido (se for ISS próprio sobre receita, 1030500)
+02;CP;;;Baixa;Títulos sem natureza no TOTVS: definir caso a caso

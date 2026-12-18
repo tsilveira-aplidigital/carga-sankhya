@@ -59,3 +59,13 @@ As extrações da DSF são carregadas num PostgreSQL local (banco `carga-sankhya
 Schemas: `bruto` (uma tabela por arquivo da DSF: `bruto.sa1`, `bruto.se1`…, com `emp` e `data_extracao`
 na frente de todas as colunas, em texto e sem espaços à direita), `depara`, `carga` e `controle`
 (`controle.carga_arquivo` registra cada arquivo carregado). Recarregar a mesma pasta substitui só aquela data.
+
+### Cadastros do Sankhya e revisão dos de-paras
+
+1. Rode as consultas de `extracao\sankhya_referencias.sql` no Sankhya e salve as exportações em `dados\sankhya\`
+   (qualquer nome: a tabela é reconhecida pelas colunas).
+2. `carregar_sankhya.bat` carrega no schema `sankhya` e cruza com o TOTVS (visões `depara.v_*`).
+3. `gerar_planilha.bat` gera `dados\saida\depara\Depara_Revisao_AAAAMMDD.xlsx` para o Financeiro.
+
+As sugestões de natureza e de tipo de título ficam em `mapeamento\de-para\*_sugestao.csv`.
+Requer `pip install xlrd` para ler o .xls exportado pelo Sankhya.
