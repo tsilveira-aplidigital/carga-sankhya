@@ -116,6 +116,7 @@ SELECT b.emp, b.a6_cod banco, b.a6_agencia agencia, b.a6_numcon conta, b.a6_nome
        coalesce(p.qtd, 0) qtd_titulos_cr, coalesce(p.saldo, 0) saldo_titulos_cr,
        (SELECT string_agg(c.codctabcoint || ' ' || coalesce(c.descricao, ''), ' | ') FROM cta c
          WHERE c.kb = ltrim(depara.digitos(b.a6_cod), '0') AND c.ka = ltrim(depara.digitos(b.a6_agencia), '0')
+           AND (c.codemp IS NULL OR c.codemp IN (SELECT e.codemp FROM depara.v_empresas e WHERE e.emp = b.emp))
            AND (c.kc = ltrim(depara.digitos(b.a6_numcon), '0')
                 OR left(c.kc, -1) = ltrim(depara.digitos(b.a6_numcon), '0'))) contas_sankhya_encontradas,
        d.codctabcoint codctabcoint_decidido, d.observacao

@@ -100,8 +100,11 @@ def main():
             FROM depara.v_parceiros WHERE situacao <> 'Encontrado' ORDER BY situacao, saldo DESC""")
         cta = consulta(conn, """
             SELECT emp, banco, agencia, conta, nome, saldo_cadastro_totvs, qtd_titulos_cr, saldo_titulos_cr,
-                   contas_sankhya_encontradas, codctabcoint_decidido, observacao
-            FROM depara.v_contas_bancarias WHERE ativa ORDER BY emp, saldo_titulos_cr DESC, banco""")
+                   contas_sankhya_encontradas,
+                   coalesce(codctabcoint_decidido::text,
+                            CASE WHEN contas_sankhya_encontradas NOT LIKE '%|%' THEN split_part(contas_sankhya_encontradas, ' ', 1) END),
+                   observacao
+            FROM depara.v_contas_bancarias WHERE ativa ORDER BY contas_sankhya_encontradas IS NULL DESC, emp, saldo_titulos_cr DESC, banco""")
         emp = consulta(conn, "SELECT emp, filial, descricao, codemp, nomefantasia, cgc FROM depara.v_empresas ORDER BY 1, 2")
 
     wb = Workbook()
