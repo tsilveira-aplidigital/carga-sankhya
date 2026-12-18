@@ -141,6 +141,8 @@ def main():
             conn.commit()
             obs = f"  ({nul} NUL removidos)" if nul else ""
             print(f"{p.name[:48]:48} {tab:7} {emp:3} {n:>8,} {c:>7}{obs}".replace(",", "."))
+        conn.execute((RAIZ / "depara.sql").read_text(encoding="utf-8"))
+        conn.commit()
     if ignorados:
         print("\nIgnorados (nome fora do padrão):", ", ".join(ignorados))
     print("\nCarga concluída.")
