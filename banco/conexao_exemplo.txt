@@ -1,0 +1,6 @@
+# Copie este arquivo para "banco\conexao.env" e ajuste. O conexao.env NÃO vai para o git.
+PGHOST=localhost
+PGPORT=5432
+PGDATABASE=carga-sankhya
+PGUSER=postgres
+PGPASSWORD=troque-aqui

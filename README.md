@@ -47,3 +47,15 @@ Detalhes em `transformador/README.md`.
 - [ ] Reforma tributária: GRUPOIBSCBS/CODCLASTRIBNAC vazios nos 4.022 produtos de produção (ver mapeamento/Perfil_TGFPRO_Producao.xlsx)
 - [ ] Regra do sufixo -S no AD_IDEXTERNO de serviços e fonte do SKU completo no TOTVS
 - [ ] Documentar SE2, SA6, SE8, SB2, SB9, CT1, CQ1, CTT (gerador da Red Rex) e escrever os scripts
+
+## Banco de dados (PostgreSQL)
+
+As extrações da DSF são carregadas num PostgreSQL local (banco `carga-sankhya`) para consulta em SQL.
+
+1. Uma vez: rode `instalar.bat` de novo (instala o driver `psycopg`) e copie `banco\conexao_exemplo.txt`
+   para `banco\conexao.env`, ajustando usuário e senha. O `conexao.env` não vai para o git.
+2. A cada extração: `carregar.bat dados\dsf\20261218`
+
+Schemas: `bruto` (uma tabela por arquivo da DSF: `bruto.sa1`, `bruto.se1`…, com `emp` e `data_extracao`
+na frente de todas as colunas, em texto e sem espaços à direita), `depara`, `carga` e `controle`
+(`controle.carga_arquivo` registra cada arquivo carregado). Recarregar a mesma pasta substitui só aquela data.
