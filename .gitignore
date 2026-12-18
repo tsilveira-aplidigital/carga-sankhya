@@ -1,6 +1,4 @@
-# Dados reais de clientes, fornecedores e financeiros nunca entram no repositório
-saida/*
-!saida/.gitkeep
+# Os dados da carga ficam em dados/ (versionados por decisão do projeto, repositório privado)
 *.env
 .env*
 credenciais*
