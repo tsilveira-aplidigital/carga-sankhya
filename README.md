@@ -69,3 +69,11 @@ na frente de todas as colunas, em texto e sem espaços à direita), `depara`, `c
 
 As sugestões de natureza e de tipo de título ficam em `mapeamento\de-para\*_sugestao.csv`.
 Requer `pip install xlrd` para ler o .xls exportado pelo Sankhya.
+
+### Simulação das cargas
+
+Parceiros e produtos **não** são carregados: os cadastros de produção do Sankhya são a referência (decisão do
+Financeiro em 18/12). Títulos e saldos usam o CODPARC do Sankhya, encontrado pelo CNPJ/CPF.
+
+`simular.bat [AAAA-MM-DD]` preenche `carga.tgffin_provisorio` e `carga.tgfmbc` e gera em
+`dados\saida\simulacao\AAAAMMDD\` os arquivos de carga e a planilha de conciliação/exceções.
