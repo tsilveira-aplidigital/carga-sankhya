@@ -17,6 +17,7 @@ from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
 
 from banco.carregar import ler_conexao, RAIZ
+from banco.validar import validar
 
 COLS_FIN = ["ad_idexterno", "codemp", "codparc", "recdesp", "numnota", "serienota", "desdobramento", "dtneg", "dtvenc",
             "vlrdesdob", "codmoeda", "vlrmoeda", "codnat", "codcencus", "codtiptit", "codctabcoint", "nossonum",
@@ -114,6 +115,7 @@ def main():
             JOIN carga.tgfmbc m ON m.ad_idexterno = 'SALDO-' || v.emp || '-' || v.banco || '-' || v.agencia || '-' || v.conta
             ORDER BY 1, 6 DESC""")
         saldos = cur.fetchall()
+        _, erros_mbc = validar(conn, "tgfmbc")
 
     wb = Workbook()
     ws = wb.active
@@ -137,13 +139,15 @@ def main():
                          "CODCTABCOINT", "Motivo"], excecoes, moeda={9, 10})
     aba(wb, "Saldos bancários", ["Empresa", "Banco", "Agência", "Conta", "Nome", "Saldo (cadastro TOTVS)",
                                  "CODCTABCOINT", "Pendências"], saldos, moeda={6})
+    aba(wb, "Validação TGFMBC", ["ID externo", "Coluna", "Problema (regras do LEIA-ME do template)"], erros_mbc)
     rel = saida / f"Simulacao_Carga_{corte:%Y%m%d}.xlsx"
     wb.save(rel)
     print(f"Simulação com corte em {corte:%d/%m/%Y}")
     print(f"{'empresa':12} {'cart':4} {'aberto':>7} {'carga':>7} {'exceção':>8} {'fora':>7}")
     for r in resumo:
         print(f"{r[0]:12} {r[1]:4} {r[2]:>7} {r[4]:>7} {r[6]:>8} {r[8]:>7}")
-    print(f"\nTGFMBC: {n_mbc} contas com saldo\nArquivos em {saida}")
+    print(f"\nTGFMBC: {n_mbc} contas com saldo, {len(erros_mbc)} problemas de template (aba Validação TGFMBC)")
+    print(f"Arquivos em {saida}")
 
 
 if __name__ == "__main__":
